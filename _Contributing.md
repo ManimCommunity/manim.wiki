@@ -1,0 +1,1 @@
+What you need to know before contributing to the project.
