@@ -79,7 +79,7 @@ See an example on list item 4.
     # python code here
 ```
 
-Also, if this is a video- or animation-related change, please try to add an example GIF or video if possible for demonstration purposes.
+**NOTE: Also, if this is a video- or animation-related change, please try to add an example GIF or video if possible for demonstration purposes.**
 
 Make sure to be as explicit as possible in your documentation. We all want the users to have an easier time using this library.
 
