@@ -22,6 +22,7 @@ Example:
 ```py
 class MyClass:
     """My cool class. Long or short (whatever is more appropriate) description here.
+
     Parameters
     ----------
     name : :class:`str`
@@ -106,7 +107,7 @@ Always specify types with the correct **role** (see https://www.sphinx-doc.org/e
 
 1. If it's on stdlib: Use `<name>` directly. If it's a class, just the name is enough. If it's a method (`:meth:`) or attribute (`:attr:`), dotted names may be used (e.g. ``:meth:`str.to_lower` ``).
 
-Example: `:class:`int` ``, ``:class:`str` ``, ``:class:`float` ``, ``:class:`bool``
+Example: ``:class:`int` ``, ``:class:`str` ``, ``:class:`float` ``, ``:class:`bool``
 
 2. If it's on the same file as the docstring or, for methods and attributes, under the same class, then the name may also be specified directly.
 
