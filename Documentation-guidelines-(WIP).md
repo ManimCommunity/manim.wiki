@@ -109,6 +109,10 @@ Example: ``:class:`MyClass` `` referring to a class in the same file; ``:meth:`p
 
 Example: ``:class:`~.Animation` ``, ``:meth:`~.VMobject.set_color` ``, ``:attr:`~.VMobject.color` ``
 
+4. If it's a class from a different module, specify the full dotted syntax.
+
+Example: ``:class:`numpy.array` `` for a numpy array.
+
 ## Type specifications
 
 **The following instructions refer to types of attributes, parameters and return values.** When specifying a type mid-text, it does not necessarily have to be typeset. However, if it's a class name, a method, or an enum's attribute/variant, then it is recommended to be typeset at least on the first occurrence of the name, so that the users can quickly jump to the related documentation.
