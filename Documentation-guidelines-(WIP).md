@@ -1,5 +1,12 @@
 When submitting a new class through a PR, or any changes in general, there should be documentation where possible. Here are the guidelines for writing it.
 
+# Table of contents
+
+1. [Numpy format](#numpy-format)
+2. [Types](#types)
+    1. [Path specifications](#path-specifications)
+    2. [Type specifications](#type-specifications)
+
 # Numpy format
 
 Use the numpy format for sections and formatting - see [https://numpydoc.readthedocs.io/en/latest/format.html](https://numpydoc.readthedocs.io/en/latest/format.html).
@@ -95,7 +102,7 @@ def my_function(thing, other, name, *, d, test=45):  # typings are optional for 
 
 Always specify types with the correct **role** (see https://www.sphinx-doc.org/en/1.7/domains.html#python-roles) for the sake of proper rendering. E.g.: Use ``:class:`int` `` to refer to an int type, and in general ``:class:`<path>` `` to refer to a certain class (see `Path specification` below). See after for more specific instructions.
 
-## Path specification
+## Path specifications
 
 1. If it's on stdlib: Use `<name>` directly. If it's a class, just the name is enough. If it's a method (`:meth:`) or attribute (`:attr:`), dotted names may be used (e.g. ``:meth:`str.to_lower` ``).
 
@@ -124,26 +131,26 @@ Example: ``:class:`numpy.array` `` for a numpy array.
 
 Example: `Optional[:class:`str`]` means you can either specify a `str` or `None`.
 
-4. If more than one type is possible, use `Union[type_1, type_2, (...), type_n]`, where all the `type_n` must follow the guidelines in the current section. Note that, if one of these types is `None`, then the Union should be wrapped with `Optional` instead.
+5. If more than one type is possible, use `Union[type_1, type_2, (...), type_n]`, where all the `type_n` must follow the guidelines in the current section. Note that, if one of these types is `None`, then the Union should be wrapped with `Optional` instead.
 
 Example: ``Union[:class:`str`, :class:`int`]`` for either `str` or `int`.
 ``Optional[Union[:class:`int`, :class:`bool`]]`` for either `int`, `bool` or `None`.
 
-5. **Dictionaries:** Use `Dict[key_type, value_type]`, where `key_type` and `value_type` must follow the guidelines in the current section.
+6. **Dictionaries:** Use `Dict[key_type, value_type]`, where `key_type` and `value_type` must follow the guidelines in the current section.
 
 Example: ``Dict[:class:`str`, :class:`~.Mobject`]`` is a dictionary that maps strings to Mobjects.
 ``Dict[:class:`str`, Union[:class:`int`, :class:`MyClass`]]`` is a dictionary that maps a string to either an int or an instance of `MyClass`.
 
-6. **If the parameter is a list:** Note that it is very rare to require the parameter to be exactly a `list` type. One could usually specify a `tuple` instead, for example. So, in order to cover all cases, consider:
-  1. If the parameter only needs to be an `Iterable`, i.e., if the function only requires being able to iterate over this parameter's value (e.g. can be a `list`, `tuple`, `str`, but also `zip()`, `iter()` and so on), then specify `Iterable[type_here]`, where `type_here` is the type of the iterable's yielded elements and should follow the format in the present section (`Type specifications`).
+7. **If the parameter is a list:** Note that it is very rare to require the parameter to be exactly a `list` type. One could usually specify a `tuple` instead, for example. So, in order to cover all cases, consider:
+    1. If the parameter only needs to be an `Iterable`, i.e., if the function only requires being able to iterate over this parameter's value (e.g. can be a `list`, `tuple`, `str`, but also `zip()`, `iter()` and so on), then specify `Iterable[type_here]`, where `type_here` is the type of the iterable's yielded elements and should follow the format in the present section (`Type specifications`).
 
 Example: ``Iterable[:class:`str`] `` for any iterable of strings; ``Iterable[:class:`~.Mobject`]`` for an iterable of Mobjects; etc.
 
-  2. If you require being able to index the parameter (i.e. `x[n]`) or retrieve its length (i.e. `len(x)`), or even just pass it to a function that requires any of those, then specify `Sequence`, which allows any list-like object to be specified (e.g. `list`, `tuple`...)
+    2. If you require being able to index the parameter (i.e. `x[n]`) or retrieve its length (i.e. `len(x)`), or even just pass it to a function that requires any of those, then specify `Sequence`, which allows any list-like object to be specified (e.g. `list`, `tuple`...)
 
 Example: ``Sequence[:class:`str`] `` for a sequence of strings; ``Sequence[Union[:class:`str`, :class:`int`]]`` for a sequence of integers or strings.
 
-  3. If you EXPLICITLY REQUIRE it to be a `list` for some reason, then use `List[type]`, where `type` is the type that any element in the list will have. It must follow the guidelines in the current section.
+    3. If you EXPLICITLY REQUIRE it to be a `list` for some reason, then use `List[type]`, where `type` is the type that any element in the list will have. It must follow the guidelines in the current section.
 
 7. **If the return type is a list or tuple:** Specify `List[type]` for a list, `Tuple[type_a, type_b, (...), type_n]` for a tuple (if the elements are all different) or `Tuple[type, ...]` (if all elements have the same type). Each `type_n` on those representations correspond to elements in the returned list/tuple, and must follow the guidelines in the current section.
 
