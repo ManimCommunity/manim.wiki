@@ -73,7 +73,7 @@ See an example on list item 4.
 
 See an example on list item 4.
 
-4. The usage of `Examples` in order to specify an example of usage of a function **is highly encouraged** and, in general, should be specified for _every function_ unless its usage **extremely obvious**, which can be debatable. Even if it is, it's always a good idea to add an example in order to give a better orientation to the documentation user. Use the following format for Python code:
+4. The usage of `Examples` in order to specify an example of usage of a function **is highly encouraged** and, in general, should be specified for _every function_ unless its usage is **extremely obvious**, which can be debatable. Even if it is, it's always a good idea to add an example in order to give a better orientation to the documentation user. Use the following format for Python code:
 ```rst
 ::
     # python code here
@@ -115,8 +115,6 @@ def my_function(thing, other, name, *, d, test=45):  # typings are optional for 
   # code...
   pass
 ```
-
-4.
 
 # Types
 
