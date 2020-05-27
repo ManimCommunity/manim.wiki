@@ -1,7 +1,0 @@
-Contributing
-test
-
-Test
-
-
-test
