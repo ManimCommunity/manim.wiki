@@ -47,7 +47,8 @@ class MyClass:
     id : :class:`int`
         The user's id.
     mobj : Optional[:class:`~.Mobject`], optional
-        The mobject linked to this instance. Defaults to `Mobject()` (is set to that if `None` is specified).
+        The mobject linked to this instance. Defaults to `Mobject()` \
+(is set to that if `None` is specified).
     
     Attributes
     ----------
@@ -100,7 +101,8 @@ def my_function(thing, other, name, *, d, test=45):  # typings are optional for 
   d : :class:`~.SomeClassFromFarAway`
       Sets thing D to this value.
   test : :class:`int`, optional
-      Defines the amount of times things should be tested. Defaults to 45, because that is almost the meaning of life.
+      Defines the amount of times things should be tested. \
+Defaults to 45, because that is almost the meaning of life.
   
   Returns
   -------
