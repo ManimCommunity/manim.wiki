@@ -32,7 +32,7 @@ This includes:
 
 1. The usage of `Attributes` to specify ALL ATTRIBUTES (!!!) that a class can have, their respective types and a brief (or long, if needed) description. (See more on types on the next section.)
 
-Also, `__init__` parameters should be specified as `Parameters` on the class docstring. Note that this can be omitted if the parameters and the attributes are the exact same (i.e., dataclass) - priority should be given to the `Attributes` section, in this case, which must **always be present**. (See more on Parameters in number 2 of this list.)
+Also, `__init__` parameters should be specified as `Parameters` **on the class docstring**, _rather than under_ `__init__`. Note that this can be omitted if the parameters and the attributes are the exact same (i.e., dataclass) - priority should be given to the `Attributes` section, in this case, which must **always be present**, unless the class specifies no attributes at all. (See more on Parameters in number 2 of this list.)
 
 Example:
 
