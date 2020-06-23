@@ -1,7 +1,12 @@
 When adding a new feature, it should always be tested. Tests prevent manim from breaking at each new feature added, by checking if any other feature has been broken/unintentionally modified.
 
 ## Table of Contents:
-- []
+- [How do tests work here?](#How-do-tests-work-here?)
+  * [How it works](#How-it-works)
+  * [Architecture](#Architecture)
+- [Adding a new test](#Adding-a-new-test)
+  * [For a graphic feature](#If-this-is-a-graphic-feature-(i.e-something-that-can-be-seen-on-a-frame,-not-a-CLI-thing-etc):)
+  * [For other features](#If-this-is-not-a-graphic-feature)
 
 ## How do tests work here?
 To conduct our tests, we use `pytest`. Launching the command `pytest` in `manim/` will start the testing process, and will show if there is something wrong. 
