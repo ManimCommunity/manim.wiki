@@ -1,4 +1,4 @@
-When adding a new feature, it should always be tested. Tests prevent manim from breaking at each new feature added, by checking if any other feature has been broken/unintentionally modified.
+When adding a new feature, it should always be tested. Tests prevent manim from breaking at each new feature added by checking if any other feature has been broken and/or been unintentionally modified.
 
 ## Table of Contents:
 - [How do tests work here?](#How-do-tests-work-here?)
@@ -9,54 +9,59 @@ When adding a new feature, it should always be tested. Tests prevent manim from 
   * [For other features](#If-this-is-not-a-graphic-feature)
 
 ## How do tests work here?
-To conduct our tests, we use `pytest`. Launching the command `pytest` in `manim/` will start the testing process, and will show if there is something wrong. 
+To conduct our tests, we use `pytest`. Running the `pytest` command in `manim/` will start the testing process, and will show if there is something wrong. 
 ### How it works: 
-Basically, as manim is a video library these tests focus mainly on testing frames. To do so, we take a pre-rendered frame of some feature and we compare a new frame of this precise feature with it. If it matches, then, great, if not, then something has been modified.
+Essentially, because `manim` is a video library, these tests focus mainly on testing frames. To do so, we take a pre-rendered frame of each feature and compare a new frame of this precise feature with it. If it matches, the tests are successful.
 #### Architecture:
 `Tests` directory looks like this: 
 ```
 tests/
-   tests_cache/ #(1)
+   tests_cache/  # (1)
       graph/
          ...
       writing/
       ...
-   tests_data/ #(2)
+   tests_data/  # (2)
       creation/
       geometry/
       <module_name>/
       ...
-   conftest.py #(3)
-   testing_utils #(4)
-   test_CLI.py #(5)
+   conftest.py  # (3)
+   testing_utils  # (4)
+   test_CLI.py  # (5)
    test_creation.py
    test_<module_name>.py
    ...
 ``` 
-(1) `tests_cache/` is where the cache of some tests are contained. You may know that Manim sometimes caches some data (e.g, Latex data, etc) to be reused later in order to save time. Some tests use cached data as well, and it is saved here. The name of the directory corresponds to the name of the module tested. 
+1. `tests_cache/` is where the cache of some tests are contained. You may know that Manim sometimes caches some data (e.g, Latex data, etc) to be reused later in order to save time. Some tests use cached data as well, and it is saved here. The name of the directory corresponds to the name of the module tested. 
 
-(2) `test_data/` is the core of the tests. This is where the pre-rendered frame are stored, under the form of numpy array (`.npy`). To conduct our tests, we compare the rendered frame with these frames. 
+2. `test_data/` is the core of the tests. This is where the pre-rendered frame are stored (in the form of `numpy` array; `.npy`). To conduct our tests, we compare the rendered frame with these frames. 
 
-(3) Used by pytest, and contains some utils.
+3. Used by pytest, and contains some utilities for tests.
 
-(4) Contains functions that will be used to conduct our tests. The most important things here are the class `SceneTester` and `set_test_scene` SceneTester will handle the testing process, i.e loading frames and comparing. (Note : SceneTester is only used for graphic features). `set_test_scene` is used when adding a new test.
+4. Contains functions that will be used to conduct our tests. The most important things here are the class `SceneTester` and `set_test_scene`. SceneTester will handle the testing process, including loading frames and comparing them. (Note: SceneTester is only used for graphic features). `set_test_scene` is used when adding a new test.
 
-(5) Here are the test files. They must begin with "test_" to be read by pytest. The syntax is the following : `test_<module_name>.py`.
+5. Here are the test files. They must begin with "test_" to be read by pytest. The syntax is the following: `test_<module_name>.py`.
 
-## Adding a new test: 
-There are a few steps to do, and you have to follow **very closely** the syntax and the structure presented.
-### If this is a graphic feature (i.e something that can be seen on a frame, not a CLI thing etc):
-First of all, the test must be written in the correct file. Follow the structure presented above: the file_name must be something like test_<module_name>.py
-Example: Let's say that I want to test `Circle` object. Circle lives within `geometry.py`, so my file_name will be `test_geometry.py`.
+## Adding a new test
+There are only a few steps to take, but you must **very closely** follow the syntax and the structure presented.
 
-Then, write the tested Scene. Example, for `Circle`:
+### Graphic Features (i.e something that can be seen on a frame, not a CLI thing etc)
+First of all, the test must be written in the correct file. Follow the structure presented above: the filename must be something like test_<module_name>.py. 
+
+For example, let's say that I want to test `Circle` object. Circle lives within `geometry.py`, so my filename will be `test_geometry.py`.
+
+Then, write the tested Scene:
 ```python
 class CircleTest(Scene):
     def construct(self):
         circle = Circle()
         self.play(Animation(circle))
 ```
-Scene name must follow a precise syntax. Its name **must **be `<thing_tested>Test`. The construct must be restricted to the strict related to the object tested, as we only want to test a precise thing. For example, here, I just put Animation to show the circle as my aim is to test `Circle` and not any animation. 
+
+###### Below is WIP
+
+Scene names must follow a precise syntax. Its name **must** be `<thing_tested>Test`. The construct must be restricted to the strict related to the object tested, as we only want to test a precise thing. For example, here, I just put Animation to show the circle as my aim is to test `Circle` and not any animation. 
 
 As you may have noticed, the scenes will be tested thanks to `test_scene` function at the end of each test_<module_name>.py (expect for non-graphic feature test files). 
 It looks like this: 
