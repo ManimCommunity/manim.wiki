@@ -70,6 +70,24 @@ class MyClass:
 
 See an example on list item 4.
 
+**NOTE:** If documenting varargs (args and kwargs), make sure to document them by listing the possible types of each value specified, like this:
+```
+Parameters
+----------
+args : Union[:class:`int`, :class:`float`]
+  The args specified can be either an int or a float.
+kwargs : :class:`float`
+  The kwargs specified can only be a float.
+```
+Note that, if the kwargs expect specific values, those can be specified in a sectionn such as `Other Parameters`:
+```
+Other Parameters
+----------------
+kwarg_param_1 : :class:`int`
+  Parameter documentation here
+(etc)
+```
+
 3. The usage of `Returns` to indicate what is the type of this function's return value and what exactly it returns (i.e., a brief - or long, if needed - description of what this function returns). Can be omitted if the function does not explicitly return (i.e., always returns `None` because `return` is never specified, and it is very clear why this function does not return at all). In all other cases, it should be specified.
 
 See an example on list item 4.
@@ -77,6 +95,7 @@ See an example on list item 4.
 4. The usage of `Examples` in order to specify an example of usage of a function **is highly encouraged** and, in general, should be specified for _every function_ unless its usage is **extremely obvious**, which can be debatable. Even if it is, it's always a good idea to add an example in order to give a better orientation to the documentation user. Use the following format for Python code:
 ```rst
 ::
+
     # python code here
 ```
 
@@ -112,6 +131,7 @@ Defaults to 45, because that is almost the meaning of life.
   Examples
   --------
   Normal usage::
+
       my_function(5, np.array([1, 2, 3]), "Chelovek", d=SomeClassFromFarAway(cool=True), test=5)
   """
   # code...
