@@ -70,7 +70,7 @@ class MyClass:
 
 See an example on list item 4.
 
-**NOTE:** If documenting varargs (args and kwargs), make sure to document them by listing the possible types of each value specified, like this:
+**NOTE:** When documenting varargs (args and kwargs), make sure to document them by listing the possible types of each value specified, like this:
 ```
 Parameters
 ----------
@@ -79,7 +79,7 @@ args : Union[:class:`int`, :class:`float`]
 kwargs : :class:`float`
   The kwargs specified can only be a float.
 ```
-Note that, if the kwargs expect specific values, those can be specified in a sectionn such as `Other Parameters`:
+Note that, if the kwargs expect specific values, those can be specified in a section such as `Other Parameters`:
 ```
 Other Parameters
 ----------------
