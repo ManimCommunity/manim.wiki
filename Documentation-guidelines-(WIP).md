@@ -10,6 +10,7 @@ When submitting a new class through a PR, or any changes in general, there shoul
 
 
 # Formatting and running tests
+Please run these lines locally to prepare the pull request:
 * Run `black` for autoformation
 * Run `pytest` in the `manim-community/` folder
 # General docstring rules
