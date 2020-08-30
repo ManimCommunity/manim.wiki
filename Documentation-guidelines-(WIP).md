@@ -1,12 +1,17 @@
 When submitting a new class through a PR, or any changes in general, there should be documentation where possible. Here are the guidelines for writing it.
 
 # Table of contents
-1. [General docstring rules](#general-docstring-rules)
-2. [Numpy format](#numpy-format)
-3. [Types](#types)
+1. [Formatting and running tests](#formatting-and-running-tests)
+2. [General docstring rules](#general-docstring-rules)
+3. [Numpy format](#numpy-format)
+4. [Types](#types)
     1. [Path specifications](#path-specifications)
     2. [Type specifications](#type-specifications)
 
+
+# Formatting and running tests
+* Run `black` for autoformation
+* Run `pytest` in the `manim-community/` folder
 # General docstring rules
 
 Please begin the description of the class/function in the same line as the 3 quotes:
