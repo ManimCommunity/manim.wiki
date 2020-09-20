@@ -1,5 +1,47 @@
 Everybody is very welcome to contribute examples to the docs, which will occur here: https://manimce.readthedocs.io/en/latest/examples.html
 ## How examples should look like
+For new contributors, having straight forward examples is a very good resource for quickly learning manim.
+
+Therefore, here are some guidelines for creating the examples (these are currently ideas from me (@kolibril13), so please give feedback, I will then continuously update this list):
+* Examples should be as minimal as possible --> easy to understand
+* There should be a balance of animated and non-animated examples.
+    * as manim is there to make animations, we should, of course, include lots of animated examples.
+    * **However** lots of examples (like the size of a plot-axis, making an area, annotation stuff, setting opacities, making texts) will also work very well as images. For people that read the docs, it will be a lot more convenient to look at an example and immediately see what they want to see, instead of having an animation, that has also the time component and therefore one more abstraction level. So animations should be avoided when they are not necessary. 
+* Examples should not have uncommented code or comments in the code -> Explanations should be added outside the example code
+* Examples can be organized into chapters and subchapters
+* Please make sure that the examples run on the current master of manim community when you contribute an example.
+* As soon as version 0.1 of manim is released, the docs will be a snapshot of that version. Examples contributed after the release will only be shown when the next version of manim is released #TODO: Best solution must still be discussed.
+
+## How examples are structured:
+
+
+
+* Shapes
+* Annotations
+    * Arrows
+    * Braces
+
+* Plots 
+* Text
+    * How to set fonts [ ]
+    * How to scale, align, colour text [ ]
+    * How to use text to annotate things [ ]
+    * Show how text is used in different languages [ ]
+    * We could use examples from here 3b1b#680  [ ]
+* Formulas
+    * Show different use cases: integrals, derivatives, etc. [ ]
+    * Show how to label specific variables in certain colours and their limitations (e.g. I remember that it was not possible to colour variables that are written in a tex vector) [ ]
+    * Show how to align equations in a way that they look nicely (e.g. how to make equal signs with the same indent level) [ ]
+* 3D 
+* Camera settings
+* Animations
+    * Transformations
+    * Updates
+* Neat projects
+* AdvancedProjects
+
+
+
 
 
 ## How to write examples
