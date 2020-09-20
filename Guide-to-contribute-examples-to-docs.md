@@ -45,7 +45,9 @@ When you want to work on something, or when you have an open pr on an example, p
 * Camera settings
 * Animations
     * Transformations
-    * Updates
+    * Updaters
+         * normal updaters with dt [kolibril]
+         * updaters with valuetrackers [kolibril]
 * Neat projects
 * AdvancedProjects
 
