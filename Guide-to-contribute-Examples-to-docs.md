@@ -25,7 +25,11 @@ In the building process of the docs, all `.rts` are scanned and `.. manim::` blo
 Here is the syntax:
 * `.. manim:: Formula1` has no indentation.
 * The flags are followed in the next line (no blank line here!), with the indention level of one tab.
-* All flags can be added by having them lined up next to each other.
+* All flags can be added by having them lined up next to each other. Possible flags are:
+    *  `:quality:` medium   
+Controls render quality of the video, in analogy to the corresponding command-line flags. The default for the docs should be medium, but one can also use low or high here.
+    *  `:save_last_frame:` Last frame of the scene will be rendered and displayed, instead of a video.
+    *  `:hide_source:` Hides the python code and only shows the rendered example.
 
 * After the last flag, there is an empty line
 * Finally, here comes the manim code, also with start indention level of one tab, and python related indention.
