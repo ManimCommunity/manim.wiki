@@ -10,6 +10,7 @@ The source of those packages is located at [https://github.com/naveen521kk/manim
 There are three subfolders inside that link. Each one is a different package where [`manim.portable`](https://github.com/naveen521kk/manim-build/tree/master/Choco%20Package/manim.portable) is a package which is not published to Chocolatey as it is for the future where we would be producing portable installation using [NuGet Python Package](https://www.nuget.org/packages/python/) which includes python and all of Manim's dependencies. You could look at other parts of the repo where you could find some [NSIS(`.nsi`) scripts](https://nsis.sourceforge.io/Main_Page) which was in the plan to make classic installer for windows but is still half done and not testing. See the below video of how it looks.
 
 ![manim-installer-nsis](https://cdn.discordapp.com/attachments/617022896857939976/760889491770310686/manim-install.gif)
+
 PS> This was run-in [@naveen521kk](https://github.com/naveen521kk) personal computer.
 
 ## What does the PowerShell Script do?
