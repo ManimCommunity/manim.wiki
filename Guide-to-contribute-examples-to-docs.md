@@ -93,3 +93,7 @@ Controls render quality of the video, in analogy to the corresponding command-li
 
 In the example above, `Formula1` followed by  `.. manim::` and is the scene that will be rendered, so in the python code the class must have the same name: `class Formula1(Scene)`
 
+
+Further notes:
+* Sometimes, when you reload an example in your browser, it has still the old website somewhere in its cache. If this is the case, delete the website cache, or alternatively open a new "incognito" tab" in your browser, then the lastest docs should be shown
+ 
