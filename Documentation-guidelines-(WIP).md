@@ -68,7 +68,7 @@ class MyClass:
         The mobject linked to this instance.
     """
     
-    def __init__(name, id, singleton, mobj = None):  # typings are optional for now
+    def __init__(name, id, singleton, mobj = None):  # in-code typehints are optional for now
        ...
 ``` 
 
