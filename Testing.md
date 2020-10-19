@@ -143,8 +143,9 @@ _Note : The parameters are pytest fixtures. It's basically parameters that pytes
 Now, if you run pytest, you should have an assertion error `File Not Found` It's because you haven't created control data for your test. 
 To create some, it's very simple. You basically want to use `helpers.graphical_units.set_test_scene`
 
-Still with our `CircleTest` example : 
-Place yourself in tests/, create a file (let's say, create_data.py (that you will remove as soon as you're done)). 
+Next, we want to create our control data for our `CircleTest`
+There is a file called tests/template_generate_graphical_units_data.py that you can use for this purpose. 
+
 It will looks like this : 
 ```python
 class CircleTest(Scene):
@@ -155,7 +156,8 @@ class CircleTest(Scene):
 set_test_scene(CircleTest, "geometry") 
 ```
 `set_test_scene` takes two parameters : the scene to test, and the module name. It will automatically generate the control data at the right place (in this case, in `tests/control_data/graphical_units_data/geometry/CircleTest.npy` ). That's all. 
-
+Please make sure that you add the control data to git as soon as it is produced.
+Further, make sure that you don't include changes to the template script to your pull request so that the template file (template_generate_graphical_units_data.py) will be still available for others.
 ### Videos tests:
 
 To test videos generated, we use the decorator `tests.utils.videos_tester.video_comparison`
