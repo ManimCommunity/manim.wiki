@@ -17,43 +17,6 @@ Therefore, here are some guidelines for creating the examples (these are current
 * As soon as version 0.1 of manim is released, the docs will be a snapshot of that version. Examples contributed after the release will only be shown when the next version of manim is released #TODO: Still in discussion
 ## How examples are structured:
 
-Here is a first overview of how the examples will be structured.
-When you want to work on something, or when you have an open pr on an example, please add your name to these brackets -> []. When your example is merged, please replace your name with an [x] to indicate that the example is now in the docs.
- 
-* Shapes
-* Annotations
-    * Arrows [ ]
-        * Image: How to use arrow tips
-        * Image: How to use vectors 
-        * Image: How to use curved arrows 
-        * How to scale arrow tips while also scaling the arrow tip
-    * Braces [ ]
-        * How to indicate a measure
-
-* Plots 
-* Text
-    * How to set fonts [ ]
-    * How to scale, align, colour text [ ]
-    * How to use text to annotate things [ ]
-    * Show how text is used in different languages [ ]
-    * We could use examples from here 3b1b#680  [ ]
-* Formulas
-    * Show different use cases: integrals, derivatives, etc. [ ]
-    * Show how to label specific variables in certain colours and their limitations (e.g. I remember that it was not possible to colour variables that are written in a tex vector) [ ]
-    * Show how to align equations in a way that they look nicely (e.g. how to make equal signs with the same indent level) [ ]
-* 3D 
-* Camera settings
-* Animations
-    * Transformations
-    * Updaters
-         * normal updaters with dt [kolibril]
-         * updaters with valuetrackers [kolibril]
-* Neat projects
-* AdvancedProjects
-
----> Still TODO: Add import statements to all examples.
-
-
 
 
 ## How to write examples
