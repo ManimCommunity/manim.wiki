@@ -3,3 +3,4 @@ The process for creating a new release is documented [here](https://docs.github.
 
 ### Publish to PyPI (requires maintainer permissions on PyPI)
 Run `git checkout <tag>` to switch to the tag you created when the release was created. Then run `poetry publish --build` to publish to PyPI.
+**Note:** You don't need to publish it manually it is done automatically. This documented to as an backup if that action fail.
