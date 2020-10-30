@@ -1,7 +1,7 @@
 ## What's it about in short?
 
 It is about maintaining the Chocolatey Package, located at https://chocolatey.org/packages/manim, https://chocolatey.org/packages/manim.install and
-https://chocolatey.org/packages/manim-latex. These are used to install **Manim** easily on Windows.
+https://chocolatey.org/packages/manim-latex also https://chocolatey.org/packages/manimce (current and latest). These are used to install **Manim** easily on Windows.
 
 ## Where is the source?
 
@@ -20,6 +20,7 @@ PS> This was run-in [@naveen521kk](https://github.com/naveen521kk) personal comp
 The PowerShell script is very simple. It just `pip` installs the master branch of manim. If you carefully go through [`tools/chocolateyinstall.ps1`](https://github.com/naveen521kk/manim-build/blob/master/Choco%20Package/manim.install/tools/chocolateyinstall.ps1) you could see it just install `pycairo`(They don't provide wheel so installed separately) and then install Manim for zip from the master branch.). That's it on the whole. 
 Other dependencies are individual a chocolatey package like [ffmpeg](https://chocolatey.org/packages/ffmpeg) etc. They are taken as dependencies and know to chocolatey using the `.nuspec` file in each directory.
 If you went through the `manim.nuspec` you would be surprised to see it takes dependency over `manim.install`. It is because `manim` is a meta-package of `manim.install`. Nothing to confuse see what it is a meta-package in [docs](https://chocolatey.org/docs/chocolatey-faqs#what-distinction-does-chocolatey-make-between-an-installable-and-a-portable-application). This was done in aim of making a portable installation of manim and published to `manim.portable` so that user can install it using `choco install manim.portable` while the pip's one using `choco install manim`. This need's to be updated on Manim releasing a new version. Possibly can be automated as `manim-latex`. Currently, only [@naveen521kk](https://github.com/naveen521kk) is the solo maintainer there.
+Also, it is automatically maintained by tracking Github Release Sections.
 
 # `manim-latex` chocolatey package
 
