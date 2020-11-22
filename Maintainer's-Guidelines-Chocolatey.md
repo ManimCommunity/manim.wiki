@@ -1,7 +1,9 @@
 ## What's it about in short?
 
-It is about maintaining the Chocolatey Package, located at https://chocolatey.org/packages/manim, https://chocolatey.org/packages/manim.install and
-https://chocolatey.org/packages/manim-latex also https://chocolatey.org/packages/manimce (current and latest). These are used to install **Manim** easily on Windows.
+It is about maintaining the Chocolatey Package, located at 
+~~ https://chocolatey.org/packages/manim, https://chocolatey.org/packages/manim.install ~~ and
+https://chocolatey.org/packages/manim-latex also https://chocolatey.org/packages/manimce (current and latest). These are used to install **Manim** easily on Windows. 
+**Note**: The package `manim` and `manim.install` was depreciated due to a version anonymity, that the maintainer has pushed version `v1.0.0` but it was changed to `v0.1.0` which caused problems of not getting latest version. So it was done according to how chocolatey tell and was depreciated. Now `manimce` is the package until Manim reaches version `v1.0.0`.
 
 ## Where is the source?
 
