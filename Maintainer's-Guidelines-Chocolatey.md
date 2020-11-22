@@ -6,7 +6,7 @@ https://chocolatey.org/packages/manim-latex also https://chocolatey.org/packages
 
 ## Where is the source?
 
-The source of those packages is located at [https://github.com/naveen521kk/manim-build/tree/master/Choco%20Package](https://github.com/naveen521kk/manim-build/tree/master/Choco%20Package). These are simple PowerShell scripts(`.ps1`) which are executed by chocolatey when the user installs.
+The source of those packages was located at [https://github.com/naveen521kk/manim-build/tree/master/Choco%20Package](https://github.com/naveen521kk/manim-build/tree/master/Choco%20Package), but those were are archived and moved to https://github.com/naveen521kk/au-packages where it is automatically maintained along with other packages. These are simple PowerShell scripts(`.ps1`) which are executed by chocolatey when the user installs.
 
 There are three subfolders inside that link. Each one is a different package where [`manim.portable`](https://github.com/naveen521kk/manim-build/tree/master/Choco%20Package/manim.portable) is a package which is not published to Chocolatey as it is for the future where we would be producing portable installation using [NuGet Python Package](https://www.nuget.org/packages/python/) which includes python and all of Manim's dependencies. You could look at other parts of the repo where you could find some [NSIS(`.nsi`) scripts](https://nsis.sourceforge.io/Main_Page) which was in the plan to make classic installer for windows but is still half done and not testing. See the below video of how it looks.
 
@@ -16,7 +16,7 @@ PS> This was run-in [@naveen521kk](https://github.com/naveen521kk) personal comp
 
 ## What does the PowerShell Script do?
 
-### `manim.install` and `manim` package
+### `manim.install` and `manim` package(aka `manimce`)
 
 The PowerShell script is very simple. It just `pip` installs the master branch of manim. If you carefully go through [`tools/chocolateyinstall.ps1`](https://github.com/naveen521kk/manim-build/blob/master/Choco%20Package/manim.install/tools/chocolateyinstall.ps1) you could see it just install `pycairo`(They don't provide wheel so installed separately) and then install Manim for zip from the master branch.). That's it on the whole. 
 Other dependencies are individual a chocolatey package like [ffmpeg](https://chocolatey.org/packages/ffmpeg) etc. They are taken as dependencies and know to chocolatey using the `.nuspec` file in each directory.
