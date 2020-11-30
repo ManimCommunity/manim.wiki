@@ -5,3 +5,9 @@ The process for creating a new release is documented [here](https://docs.github.
 Run `git checkout <tag>` to switch to the tag you created when the release was created. Then run `poetry publish --build` to publish to PyPI. Finally, upload the `.tar.gz` file generated to GitHub Release Assets.
 
 **Note:** You don't need to publish it manually it is done automatically. This documented to as an backup if that action fail.
+
+### Documentation
+As long as we have an ongoing discussion about our `stable` branch, the default version of our documentation at https://docs.manim.community has to be changed to the latest release at https://readthedocs.org/dashboard/manimce/advanced/
+
+### Docker images
+Docker images for new releases should be built and deployed to https://hub.docker.com/r/manimcommunity/manim -- basically by building a new image by running `docker build -t manimcommunity/manim:v1.7.42 .` from the `docker` directory, and then running `docker push`. (@behackl can grant access to the docker hub organization and repository.)
