@@ -1,3 +1,7 @@
+# Checklist for the release:
+- [ ] Check if there are open PRs that should be merged for the next release
+- [ ] Updating the [changelog](https://docs.manim.community/en/latest/changelog.html) with the newest version number 
+
 ### Creating a release on GitHub
 The process for creating a new release is documented [here](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/managing-releases-in-a-repository#creating-a-release). Increment the second decimal (v0.1.0->v0.2.0) for regular releases and the third (v0.1.0->v0.1.1) for bugfixes. You don't need to create a tag on your own, as one will automatically be created for the release.
 
