@@ -21,3 +21,10 @@ Docker images for new releases should be built and deployed to https://hub.docke
 ### Update Changelog
 
 Make the changelog appear correctly with the version and date updated.
+
+### Announcements
+
+Prepare release announcement text.
+Post release announcement on reddit
+Post release announcement on Twitter
+Post release announcement on #announcements channel in discord
