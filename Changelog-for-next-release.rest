@@ -13,7 +13,7 @@ Merged PRs
 Breaking Changes
 ================
 
-- remove all CONFIG dictionaries and all calls to `digest_config` (:pr:`783`)
+- remove all CONFIG dictionaries and all calls to ``digest_config`` (:pr:`783`)
 
 
 New Features
