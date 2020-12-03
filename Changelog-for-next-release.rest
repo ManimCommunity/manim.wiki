@@ -1,0 +1,36 @@
+This page collects summaries for recently added (i.e. not yet included in a release) pull requests.
+
+########
+Open PRs
+########
+
+- Nothing is here currently.
+
+##########
+Merged PRs
+##########
+
+Breaking Changes
+================
+
+- remove all CONFIG dictionaries and all calls to `digest_config` (:pr:`783`)
+
+
+New Features
+============
+
+- Add creation animation for :class:`~.ManimBanner` (:pr:`814`)
+- Add some documentation to :meth:`~.Scene.construct` (:pr:`753`)
+
+
+Bugfixes
+========
+
+- Nothing is here yet.
+
+
+Other changes
+=============
+
+- Docker: use local files when building an image (:pr:`803`)
+- Change library name to manim (:pr:`811`)
