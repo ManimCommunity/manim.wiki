@@ -1,4 +1,8 @@
-This page collects summaries for recently added (i.e. not yet included in a release) pull requests.
+This page collects summaries for recently added (i.e. not yet included in a release) pull requests. The entries should be added in reStructuredText (the same syntax our documentation uses), and every line should mention the corresponding PR using the ``:pr:`` directive like this:
+
+- Awesome change that improved Manim by at least 4.8% (:pr:`4242`)
+
+(Note that :pr:`4242` renders as ``pull request #4242`` with the corresponding link to GitHub in our documentation.)
 
 ########
 Open PRs
