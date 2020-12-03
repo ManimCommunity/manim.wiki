@@ -36,5 +36,6 @@ Bugfixes
 Other changes
 =============
 
-- Docker: use local files when building an image (:pr:`803`)
 - Change library name to manim (:pr:`811`)
+- Docker: use local files when building an image (:pr:`803`)
+- Let ffmpeg render partial movie files directly instead of temp files (:pr:`817`)
