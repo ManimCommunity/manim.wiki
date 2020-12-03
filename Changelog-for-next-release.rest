@@ -1,6 +1,6 @@
-This page collects summaries for recently added (i.e. not yet included in a release) pull requests. The entries should be added in reStructuredText (the same syntax our documentation uses), and every line should mention the corresponding PR using the ``:pr:`` directive like this:
+This page collects summaries for recently added (i.e. not yet included in a release) pull requests to be included in `our changelog <https://docs.manim.community/en/latest/changelog.html>`_. The entries should be added in reStructuredText (the same syntax our documentation uses), and every line should mention the corresponding PR using the ``:pr:`` directive like this:
 
-- Awesome change that improved Manim by at least 4.8% (:pr:`4242`)
+- Awesome change that improved Manim by at least 3.1415% (:pr:`4242`)
 
 (Note that :pr:`4242` renders as ``pull request #4242`` with the corresponding link to GitHub in our documentation.)
 
