@@ -11,7 +11,7 @@ Open PRs
 Bug Fixes
 ---------
 
-#. Add ``disable_ligatures`` to Text ( :class:`Text` ). (via :pr:`804`)
+- Add ``disable_ligatures`` to Text ( :class:`Text` ). (via :pr:`804`)
 
 ##########
 Merged PRs
