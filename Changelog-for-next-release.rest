@@ -40,3 +40,4 @@ Other changes
 - Change library name to manim (:pr:`811`)
 - Docker: use local files when building an image (:pr:`803`)
 - Let ffmpeg render partial movie files directly instead of temp files (:pr:`817`)
+- ``manimce`` to ``manim`` & capitalizing Manim in readme (:pr:`794`)
