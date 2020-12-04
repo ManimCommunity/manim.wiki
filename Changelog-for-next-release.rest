@@ -8,10 +8,10 @@ This page collects summaries for recently added (i.e. not yet included in a rele
 Open PRs
 ########
 
-Bug Fixes
----------
+Bugfixes
+========
 
-- Add ``disable_ligatures`` to Text ( :class:`Text` ). (via :pr:`804`)
+- Add ``disable_ligatures`` to :class:`~.Text` (via :pr:`804`)
 
 ##########
 Merged PRs
@@ -29,6 +29,7 @@ New Features
 - Add creation animation for :class:`~.ManimBanner` (:pr:`814`)
 - Add some documentation to :meth:`~.Scene.construct` (:pr:`753`)
 - Add a black and white monochromatic version of Manim's logo (:pr:`826`)
+- Add support for a plugin system (``manim plugin`` subcommand + documentation) (:pr:`784`)
 
 
 Bugfixes
