@@ -25,6 +25,7 @@ New Features
 
 - Add creation animation for :class:`~.ManimBanner` (:pr:`814`)
 - Add some documentation to :meth:`~.Scene.construct` (:pr:`753`)
+- Add a black and white monochromatic version of Manim's logo (:pr:`826`)
 
 
 Bugfixes
