@@ -47,3 +47,4 @@ Other changes
 - Let ffmpeg render partial movie files directly instead of temp files (:pr:`817`)
 - ``manimce`` to ``manim`` & capitalizing Manim in readme (:pr:`794`)
 - Added flowchart for different docstring categories (:pr:`828`)
+- Improve example in module docstring of :mod:`~.animation.creation` + explicitly document buff parameter in :meth:`~.Mobject.arrange` (:pr:`825`)
