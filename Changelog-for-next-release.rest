@@ -36,6 +36,7 @@ Bugfixes
 ========
 
 - Fix doctests in .rst files (:pr:`797`)
+- Fix failing doctest after adding ``manim plugin`` subcommand (:pr:`831`)
 
 
 Other changes
