@@ -30,6 +30,8 @@ New Features
 - Add some documentation to :meth:`~.Scene.construct` (:pr:`753`)
 - Add a black and white monochromatic version of Manim's logo (:pr:`826`)
 - Add support for a plugin system (``manim plugin`` subcommand + documentation) (:pr:`784`)
+- Implement ``__add__``, ``__iadd__``, ``__sub__``, and ``__isub``__ for :class:`~.Mobject` (allowing for notation like ``some_vgroup + some_mobject``) (:pr:`790`)
+
 
 
 Bugfixes
@@ -48,3 +50,5 @@ Other changes
 - ``manimce`` to ``manim`` & capitalizing Manim in readme (:pr:`794`)
 - Added flowchart for different docstring categories (:pr:`828`)
 - Improve example in module docstring of :mod:`~.animation.creation` + explicitly document buff parameter in :meth:`~.Mobject.arrange` (:pr:`825`)
+- Disable CI pipeline for Python 3.6 (:pr:`823`)
+- Update URLs in docs (:pr:`832`)
