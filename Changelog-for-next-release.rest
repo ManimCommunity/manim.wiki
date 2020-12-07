@@ -39,7 +39,7 @@ Bugfixes
 
 - Fix doctests in .rst files (:pr:`797`)
 - Fix failing doctest after adding ``manim plugin`` subcommand (:pr:`831`)
-- Normalize the direction vector in :meth:`~.always_shift` (:pr:`839`)
+- Normalize the direction vector in :meth:`~.mobject_update_utils.always_shift` (:pr:`839`)
 
 
 Other changes
