@@ -8,10 +8,12 @@ This page collects summaries for recently added (i.e. not yet included in a rele
 Open PRs
 ########
 
-Bugfixes
-========
+Breaking Changes
+================
 
-- Add ``disable_ligatures`` to :class:`~.Text` (via :pr:`804`)
+- Typing the whole library (:pr:`835`)
+
+
 
 ##########
 Merged PRs
@@ -40,6 +42,7 @@ Bugfixes
 - Fix doctests in .rst files (:pr:`797`)
 - Fix failing doctest after adding ``manim plugin`` subcommand (:pr:`831`)
 - Normalize the direction vector in :meth:`~.mobject_update_utils.always_shift` (:pr:`839`)
+- Add ``disable_ligatures`` to :class:`~.Text` (via :pr:`804`)
 
 
 Other changes
