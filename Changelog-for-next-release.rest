@@ -8,11 +8,7 @@ This page collects summaries for recently added (i.e. not yet included in a rele
 Open PRs
 ########
 
-Breaking Changes
-================
-
-- Typing the whole library (:pr:`835`)
-
+- Nothing is here currently.
 
 
 ##########
@@ -33,6 +29,7 @@ New Features
 - Add a black and white monochromatic version of Manim's logo (:pr:`826`)
 - Add support for a plugin system (``manim plugin`` subcommand + documentation) (:pr:`784`)
 - Implement ``__add__``, ``__iadd__``, ``__sub__``, and ``__isub__`` for :class:`~.Mobject` (allowing for notation like ``some_vgroup + some_mobject``) (:pr:`790`)
+- Add type hints to several files in the library (:pr:`835`)
 
 
 
@@ -43,6 +40,7 @@ Bugfixes
 - Fix failing doctest after adding ``manim plugin`` subcommand (:pr:`831`)
 - Normalize the direction vector in :meth:`~.mobject_update_utils.always_shift` (:pr:`839`)
 - Add ``disable_ligatures`` to :class:`~.Text` (via :pr:`804`)
+- Make scene caching aware of order of Mobjects (:pr:`845`)
 
 
 Other changes
