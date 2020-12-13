@@ -30,7 +30,7 @@ New Features
 - Add support for a plugin system (``manim plugin`` subcommand + documentation) (:pr:`784`)
 - Implement ``__add__``, ``__iadd__``, ``__sub__``, and ``__isub__`` for :class:`~.Mobject` (allowing for notation like ``some_vgroup + some_mobject``) (:pr:`790`)
 - Add type hints to several files in the library (:pr:`835`)
-
+- Add some examples to :mod:`~.animation.creation` (:pr:`820`)
 
 
 Bugfixes
