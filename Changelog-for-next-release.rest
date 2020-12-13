@@ -54,3 +54,4 @@ Other changes
 - Improve example in module docstring of :mod:`~.animation.creation` + explicitly document buff parameter in :meth:`~.Mobject.arrange` (:pr:`825`)
 - Disable CI pipeline for Python 3.6 (:pr:`823`)
 - Update URLs in docs (:pr:`832`)
+- Move upcoming changelog to GitHub-wiki (:pr:`822`)
