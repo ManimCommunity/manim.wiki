@@ -8,7 +8,7 @@ This page collects summaries for recently added (i.e. not yet included in a rele
 Open PRs
 ########
 
-- Nothing is here currently.
+- Fix :class:`~.CairoText` to work with new config structure (:pr:`585`)
 
 
 ##########
