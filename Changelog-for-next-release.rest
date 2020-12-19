@@ -58,3 +58,4 @@ Other changes
 - Update URLs in docs (:pr:`832`)
 - Move upcoming changelog to GitHub-wiki (:pr:`822`)
 - Change badges in readme (:pr:`854`)
+- Exclude generated gRPC files from source control (:pr:`868`)
