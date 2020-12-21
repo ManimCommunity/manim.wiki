@@ -2,13 +2,13 @@ This page collects summaries for recently added (i.e. not yet included in a rele
 
 - Awesome change that improved Manim by at least 3.1415% (:pr:`4242`)
 
-(Note that :pr:`4242` renders as ``pull request #4242`` with the corresponding link to GitHub in our documentation.)
+(Note that :pr:`4242` renders as ``pull request #4242`` with the corresponding link to GitHub in our `documentation <https://docs.manim.community/en/latest/>`_.  Also note, that these links will function when copied to the final changelog, and are not functioning in this wiki page. )
 
 ########
 Open PRs
 ########
 
-- The tip point for arrows using :class:`~.ArrowCircleTip` has been moved to the center of the circle (:pr:`557`)
+- The tip point for arrows using :class:`~.ArrowCircleTip` has been moved to the centre of the circle (:pr:`557`)
 
 
 ##########
