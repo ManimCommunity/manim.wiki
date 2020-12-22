@@ -60,3 +60,7 @@ Other changes
 - Move upcoming changelog to GitHub-wiki (:pr:`822`)
 - Change badges in readme (:pr:`854`)
 - Exclude generated gRPC files from source control (:pr:`868`)
+
+Documentation
+=============
+- added Fading in and out examples and deprecation of FadeInFromDown and FadeOutAndShiftDown (:pr:`827`)
