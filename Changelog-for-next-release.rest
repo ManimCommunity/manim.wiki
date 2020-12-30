@@ -18,7 +18,9 @@ Merged PRs
 Breaking Changes
 ================
 
-- remove all CONFIG dictionaries and all calls to ``digest_config`` (:pr:`783`)
+- Remove all CONFIG dictionaries and all calls to ``digest_config`` and allow passing options directly to the constructor of the corresponding classes (:pr:`783`)
+- Remove old syntax for animating mobject methods by passing the methods and arguments to ``self.play``, and use a new syntax (e.g., ``self.play(my_square.animate.shift(LEFT))``) (:pr:`881`)
+
 
 
 New Features
