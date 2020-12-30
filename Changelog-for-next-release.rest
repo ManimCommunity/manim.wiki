@@ -26,15 +26,18 @@ Breaking Changes
 New Features
 ============
 
-- Add creation animation for :class:`~.ManimBanner` (:pr:`814`)
-- Add some documentation to :meth:`~.Scene.construct` (:pr:`753`)
-- Add a black and white monochromatic version of Manim's logo (:pr:`826`)
-- Add support for a plugin system (``manim plugin`` subcommand + documentation) (:pr:`784`)
-- Implement ``__add__``, ``__iadd__``, ``__sub__``, and ``__isub__`` for :class:`~.Mobject` (allowing for notation like ``some_vgroup + some_mobject``) (:pr:`790`)
-- Add type hints to several files in the library (:pr:`835`)
-- Add some examples to :mod:`~.animation.creation` (:pr:`820`)
-- Add some examples to :class:`~.DashedLine` and :class:`~.CurvesAsSubmobjects` (:pr:`833`)
-- Add new implementation for text rendered with Pango, :class:`~.MarkupText`, which can be formatted with an HTML-like syntax (:pr:`855`)
+- Added creation animation for :class:`~.ManimBanner` (:pr:`814`)
+- Added some documentation to :meth:`~.Scene.construct` (:pr:`753`)
+- Added a black and white monochromatic version of Manim's logo (:pr:`826`)
+- Added support for a plugin system (``manim plugin`` subcommand + documentation) (:pr:`784`)
+- Implemented ``__add__``, ``__iadd__``, ``__sub__``, and ``__isub__`` for :class:`~.Mobject` (allowing for notation like ``some_vgroup + some_mobject``) (:pr:`790`)
+- Added type hints to several files in the library (:pr:`835`)
+- Added some examples to :mod:`~.animation.creation` (:pr:`820`)
+- Added some examples to :class:`~.DashedLine` and :class:`~.CurvesAsSubmobjects` (:pr:`833`)
+- Added new implementation for text rendered with Pango, :class:`~.MarkupText`, which can be formatted with an HTML-like syntax (:pr:`855`)
+- Added Fading in and out examples and deprecation of ``FadeInFromDown`` and ``FadeOutAndShiftDown`` (:pr:`827`)
+- Added example for :class:`~.MoveAlongPath` to the docs (:pr:`873`)
+- Added ambient rotate for other angles - theta, phi, gamma (:pr:`660`)
 
 Bugfixes
 ========
@@ -49,6 +52,8 @@ Bugfixes
 - Fixed: `z_index` of mobjects contained in others as submobjects is now properly respected (:pr:`872`)
 - Let :meth:`~.ParametricSurface.set_fill_by_checkboard` return the modified surface to allow method chaining (:pr:`883`)
 - Mobjects added during an updater are added to ``Scene.moving_mobjects`` (:pr:`838`)
+- Pass background color to JS renderer (:pr:`876`)
+- Small fixes to docstrings. Tiny cleanups. Remove ``digest_mobject_attrs``. (:pr:`834`)
 
 Other changes
 =============
@@ -64,7 +69,8 @@ Other changes
 - Move upcoming changelog to GitHub-wiki (:pr:`822`)
 - Change badges in readme (:pr:`854`)
 - Exclude generated gRPC files from source control (:pr:`868`)
+- Added linguist-generated attribute to ``.gitattributes`` (:pr:`877`)
+- Cleanup: removed inheritance from ``object`` for some classes, refactor some imports (:pr:`795`)
+- Change several ``str.format()`` to ``f``-strings (:pr:`867`)
+- Update javascript renderer (:pr:`830`)
 
-Documentation
-=============
-- added Fading in and out examples and deprecation of FadeInFromDown and FadeOutAndShiftDown (:pr:`827`)
