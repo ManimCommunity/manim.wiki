@@ -39,6 +39,7 @@ New Features
 - Added example for :class:`~.MoveAlongPath` to the docs (:pr:`873`)
 - Added ambient rotate for other angles - theta, phi, gamma (:pr:`660`)
 - Use custom bindings for Pango (:pr:`878`)
+- Added :class:`~.Graph`, a basic implementation for (graph theory) graphs (:pr:`861`)
 
 Bugfixes
 ========
