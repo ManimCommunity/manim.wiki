@@ -54,6 +54,7 @@ Bugfixes
 - Mobjects added during an updater are added to ``Scene.moving_mobjects`` (:pr:`838`)
 - Pass background color to JS renderer (:pr:`876`)
 - Small fixes to docstrings. Tiny cleanups. Remove ``digest_mobject_attrs``. (:pr:`834`)
+- Added closed shape detection in :class:`~.DashedVMobject` in order to achieve an even dash pattern (:pr:`884`)
 
 Other changes
 =============
