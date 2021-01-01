@@ -78,7 +78,7 @@ Bugfixes
 - Pass background color to JS renderer (:pr:`876`)
 - Small fixes to docstrings. Tiny cleanups. Remove ``digest_mobject_attrs``. (:pr:`834`)
 - Added closed shape detection in :class:`~.DashedVMobject` in order to achieve an even dash pattern (:pr:`884`)
-- Use custom bindings for Pango (:pr:`878`)
+- Fix Spelling in docstrings and variables across the library (:pr:`890`)
 
 Other changes
 =============
