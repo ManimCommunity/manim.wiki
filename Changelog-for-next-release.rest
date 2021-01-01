@@ -40,6 +40,7 @@ New Features
 - Added ambient rotate for other angles - theta, phi, gamma (:pr:`660`)
 - Use custom bindings for Pango (:pr:`878`)
 - Added :class:`~.Graph`, a basic implementation for (graph theory) graphs (:pr:`861`)
+- Allow for chaining methods when using the new ``.animate`` syntax in :meth:`~.Scene.play` (:pr:`889`)
 
 Bugfixes
 ========
