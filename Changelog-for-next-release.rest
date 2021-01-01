@@ -52,7 +52,7 @@ Bugfixes
 - Make scene caching aware of order of Mobjects (:pr:`845`)
 - Fix :class:`~.CairoText` to work with new config structure (:pr:`858`)
 - Added missing argument to classes inheriting from :class:`~.Matrix` (:pr:`859`)
-- Fixed: `z_index` of mobjects contained in others as submobjects is now properly respected (:pr:`872`)
+- Fixed: ``z_index`` of mobjects contained in others as submobjects is now properly respected (:pr:`872`)
 - Let :meth:`~.ParametricSurface.set_fill_by_checkboard` return the modified surface to allow method chaining (:pr:`883`)
 - Mobjects added during an updater are added to ``Scene.moving_mobjects`` (:pr:`838`)
 - Pass background color to JS renderer (:pr:`876`)
