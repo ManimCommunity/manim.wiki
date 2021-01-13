@@ -26,7 +26,7 @@ New Features
 
 Bugfixes
 ========
-
+- Fixed bug that caused logging to use the wrong directory (:pr:`932`)
 
 Other changes
 =============
