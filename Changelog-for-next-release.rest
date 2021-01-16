@@ -31,3 +31,4 @@ Bugfixes
 Other changes
 =============
 - Fix release GitHub Action (:pr:`898`)
+- Remove dependency on progressbar (:pr:`938`)
