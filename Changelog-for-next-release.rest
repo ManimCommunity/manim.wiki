@@ -35,4 +35,5 @@ Other changes
 - Fix release GitHub Action (:pr:`898`)
 - Remove dependency on progressbar (:pr:`938`)
 - Add a Code of Conduct (:pr:`935`)
-Updated styling of "ManimCommunity" in help messages (:pr:`971`)
+- Update ManimPango v0.2.0 (:pr:`976`)
+- Updated styling of "ManimCommunity" in help messages (:pr:`971`)
