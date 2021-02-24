@@ -30,6 +30,7 @@ Bugfixes
 - Fixed bug that caused logging to use the wrong directory (:pr:`932`)
 - frame_height and frame_width can now be set via config file (:pr:`756`)
 - Fixed bug in `manim cfg export` command (:pr:`989`)
+- Fix the update of color and opacity attributes of VMobject (:pr:`1051`)
 
 Other changes
 =============
