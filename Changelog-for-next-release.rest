@@ -17,13 +17,14 @@ Merged PRs
 
 Breaking Changes
 ================
-
+- `VMobjectFromSVGPathstring` is depreciated and renamed to `SVGPathMobject`.
 
 New Features
 ============
 - Added option to create graphs from ``networkx`` directly (:pr:`893`)
 - Added functionality to convert between different types of units (:pr:`742`)
 - Automatically Import Plugins (:pr:`967`)
+- Reworked the SVG rendering engine (:pr:`915`)
 
 Bugfixes
 ========
