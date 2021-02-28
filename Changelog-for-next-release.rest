@@ -43,3 +43,4 @@ Other changes
 - Disabled STDIN interaction for ``ffmpeg concat`` (:pr:`1010`)
 - Added documentation to Matrix mobjects (:pr:`1047`)
 - Update Linux installation docs to install Pango. (:pr:`1060`)
+- Fixed typo in tutorials (:pr:`1065`)
