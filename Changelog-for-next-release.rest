@@ -25,6 +25,8 @@ New Features
 - Added functionality to convert between different types of units (:pr:`742`)
 - Automatically Import Plugins (:pr:`967`)
 - Reworked the SVG rendering engine (:pr:`915`)
+- Replace <color> syntax by Pango's <span foreground> for coloring parts of MarkupText (#1039) (:pr:`1058`)
+- Allow using colors for underline, overline and strikethrough in MarkupText (:pr:`1058`)
 
 Bugfixes
 ========
