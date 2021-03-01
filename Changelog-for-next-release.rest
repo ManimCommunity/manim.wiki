@@ -47,3 +47,4 @@ Other changes
 - Update Linux installation docs to install Pango. (:pr:`1060`)
 - Fixed typo in tutorials (:pr:`1065`)
 - Add ManimPango to ReadTheDocs requirements (:pr:`1067`)
+- Fix link to stable branch (:pr:`1053`)
