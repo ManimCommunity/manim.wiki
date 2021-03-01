@@ -119,7 +119,7 @@ def my_function(thing, other, name, *, d, test=45):  # typings are optional for 
   ----------
   thing : :class:`int`
       Specifies the index of life.
-  other : :class:`numpy.array`
+  other : :class:`numpy.ndarray`
       Specifies something cool.
   name : :class:`str`
       Specifies my name.
@@ -164,7 +164,7 @@ Example: ``:class:`~.Animation`​``, ``:meth:`~.VMobject.set_color`​``, ``:at
 
 4. If it's a class from a different module, specify the full dotted syntax.
 
-Example: ``:class:`numpy.array`​`` for a numpy array.
+Example: ``:class:`numpy.ndarray`​`` for a numpy ndarray.
 
 ## Type specifications
 
