@@ -1,50 +1,12 @@
-This page collects summaries for recently added (i.e. not yet included in a release) pull requests to be included in `our changelog <https://docs.manim.community/en/latest/changelog.html>`_. The entries should be added in reStructuredText (the same syntax our documentation uses), and every line should mention the corresponding PR using the ``:pr:`` directive like this:
+To generate a changelog for the next release, use the `scripts/dev_changelog.py` under the root of the repository. You will need to generate a GitHub Personal Access Token (PAT) to use GitHub's API in the python script. You can do so (when logged in) here https://github.com/settings/tokens.
 
-- Awesome change that improved Manim by at least 3.1415% (:pr:`4242`)
+When you're ready with your PAT, ensure your local repo is up to date with upstream and tag the latest commit with the appropriate version using `git tag vX.Y.Z HEAD`. With the tag ready, use the script as follows:
 
-(Note that :pr:`4242` renders as ``pull request #4242`` with the corresponding link to GitHub in our `documentation <https://docs.manim.community/en/latest/>`_.  Also note, that these links will function when copied to the final changelog, and are not functioning in this wiki page. )
+`python scripts/dev_changelog.py <Your-GitHub-PAT> vA.C.D..vX.Y.Z`
 
-########
-Open PRs
-########
+An example for the upcoming v0.5.0 release (at the time of writing):
+`python scripts/dev_changelog.py <Your-GitHub-PAT> v0.4.0..v0.5.0`
 
-- The tip point for arrows using :class:`~.ArrowCircleTip` has been moved to the centre of the circle (:pr:`557`)
+This will automatically generate the changelog and place it in the appropriate directory. You may then bump the version number in `pyproject.toml`, stage, and commit your changes.
 
-
-##########
-Merged PRs
-##########
-
-Breaking Changes
-================
-- `VMobjectFromSVGPathstring` is depreciated and renamed to `SVGPathMobject`.
-
-New Features
-============
-- Added option to create graphs from ``networkx`` directly (:pr:`893`)
-- Added functionality to convert between different types of units (:pr:`742`)
-- Automatically Import Plugins (:pr:`967`)
-- Reworked the SVG rendering engine (:pr:`915`)
-- Replace <color> syntax by Pango's <span foreground> for coloring parts of MarkupText (#1039) (:pr:`1058`)
-- Allow using colors for underline, overline and strikethrough in MarkupText (:pr:`1058`)
-
-Bugfixes
-========
-- Fixed bug that caused logging to use the wrong directory (:pr:`932`)
-- frame_height and frame_width can now be set via config file (:pr:`756`)
-- Fixed bug in `manim cfg export` command (:pr:`989`)
-- Fix the update of color and opacity attributes of VMobject (:pr:`1051`)
-
-Other changes
-=============
-- Fix release GitHub Action (:pr:`898`)
-- Remove dependency on progressbar (:pr:`938`)
-- Add a Code of Conduct (:pr:`935`)
-- Update ManimPango v0.2.0 (:pr:`976`)
-- Updated styling of "ManimCommunity" in help messages (:pr:`971`)
-- Disabled STDIN interaction for ``ffmpeg concat`` (:pr:`1010`)
-- Added documentation to Matrix mobjects (:pr:`1047`)
-- Update Linux installation docs to install Pango. (:pr:`1060`)
-- Fixed typo in tutorials (:pr:`1065`)
-- Add ManimPango to ReadTheDocs requirements (:pr:`1067`)
-- Fix link to stable branch (:pr:`1053`)
+With the new commit in place, update your tag with `git tag -f v0.5.0 HEAD`. You can now make a PR/push the tag for release.
