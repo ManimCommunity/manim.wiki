@@ -16,11 +16,13 @@ Run `git checkout <tag>` to switch to the tag you created when the release was c
 As long as we have an ongoing discussion about our `stable` branch, the default version of our documentation at https://docs.manim.community has to be changed to the latest release at https://readthedocs.org/dashboard/manimce/advanced/
 
 ### Docker images
-Docker images for new releases should be built and deployed to https://hub.docker.com/r/manimcommunity/manim -- basically by building a new image by running `docker build -t manimcommunity/manim:v1.7.42 .` from the `docker` directory, and then running `docker push`. (@behackl can grant access to the docker hub organization and repository.)
+Docker images for new releases are built automatically, no manual intervention required. Should it, for some other reason, be necessary to deploy a new tagged image, then this can be done by running `docker build -t manimcommunity/manim:v1.7.42 -f docker/Dockerfile .` from the repository root, and then running `docker push`. (@behackl can grant access to the docker hub organization and repository.)
 
 ### Update Changelog
 
-Make the changelog appear correctly with the version and date updated.
+Make the changelog appear correctly with the version and date updated. To do so:
+- Generate the changelog using the script in `scripts/dev_changelog.py`: run `./dev_changelog.py <github_token> v0.4.0..HEAD -o v0.5.0-changelog.rst` (for more instructions see the `dev_changelog.py` script), and then
+- move the generated file to `docs/source/changelog`.
 
 ### Announcements
 
