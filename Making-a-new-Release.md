@@ -9,11 +9,11 @@ To generate a changelog for the next release, use [scripts/dev_changelog.py](htt
 
 When you're ready with your PAT, ensure your local repo is up to date with upstream and run from the root of the project:
 
-``python scripts/dev_changelog.py <Your-GitHub-PAT> vA.C.D vX.Y.Z -o /path/to/output_file.rst``
+``python scripts/dev_changelog.py <Your-GitHub-PAT> vA.C.D HEAD -o /path/to/file.rst``
 
 An example for the upcoming v0.6.0 release (at the time of writing):
 
-``python scripts/dev_changelog.py <Your-GitHub-PAT> v0.5.0 v0.6.0``
+``python scripts/dev_changelog.py <Your-GitHub-PAT> v0.5.0 HEAD -o 0.6.0-changelog.rst``
 
 This will automatically generate a changelog and place it in the appropriate directory (`docs/source/changelog/`). Make any necessary adjustments manually via the generated rst file or by editing the GitHub PR that needs editing and regenerating the changelog.
 
