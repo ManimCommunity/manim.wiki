@@ -11,11 +11,11 @@ When you're ready with your PAT, ensure your local repo is up to date with upstr
 
 ``python scripts/dev_changelog.py <Your-GitHub-PAT> vA.C.D HEAD -o /path/to/file.rst``
 
-An example for the upcoming v0.6.0 release (at the time of writing):
+Since the script cannot interpret from `HEAD` what file the release version should be called, you'll have to edit the internal heading section manually. To avoid this manual intervention, use `git tag vX.Y.Z HEAD` to locally tag for the upcoming release.
 
-``python scripts/dev_changelog.py <Your-GitHub-PAT> v0.5.0 HEAD -o 0.6.0-changelog.rst``
+``python scripts/dev_changelog.py <Your-GitHub-PAT> v0.5.0 v0.6.0``
 
-This will automatically generate a changelog and place it in the appropriate directory (`docs/source/changelog/`). Make any necessary adjustments manually via the generated rst file or by editing the GitHub PR that needs editing and regenerating the changelog.
+This will automatically generate a changelog and place it in the appropriate directory (`docs/source/changelog/`) if the appropriate v0.6.0 tag exists. Make any necessary adjustments manually via the generated rst file or by editing the GitHub PR that needs editing and regenerating the changelog.
 
 With the new commit in place, stage your changes and make a PR. Verify the changelog appears as expected in RTD/sphinx before making the release!
 
