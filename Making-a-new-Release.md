@@ -9,20 +9,28 @@ To generate a changelog for the next release, use [scripts/dev_changelog.py](htt
 
 When you're ready with your PAT, ensure your local repo is up to date with upstream and run from the root of the project:
 
-``python scripts/dev_changelog.py <Your-GitHub-PAT> vA.C.D HEAD -o /path/to/file.rst``
+`python dev_changelog.py [OPTIONS] TOKEN PRIOR TAG [ADDITIONAL]...`
 
-Since the script cannot interpret from `HEAD` what file the release version should be called, you'll have to edit the internal heading section manually. To avoid this manual intervention, use `git tag vX.Y.Z HEAD` to locally tag for the upcoming release.
+### Running without a tag
+
+``python scripts/dev_changelog.py -o /path/to/file.rst <Your-GitHub-PAT> vA.C.D HEAD``
+
+Since the script cannot interpret from the TAG argument (which is `HEAD` in this example) the name the version of the release, you'll have to edit the internal heading section manually.
+
+### Running with a tag
+
+To avoid this manual intervention, use `git tag vX.Y.Z HEAD` to locally tag for the upcoming release. For example:
 
 ``python scripts/dev_changelog.py <Your-GitHub-PAT> v0.5.0 v0.6.0``
 
-This will automatically generate a changelog and place it in the appropriate directory (`docs/source/changelog/`) if the appropriate v0.6.0 tag exists. Make any necessary adjustments manually via the generated rst file or by editing the GitHub PR that needs editing and regenerating the changelog.
+Assuming the `v0.6.0` tag exists, this will automatically generate a changelog with the appropriate name and place it in the appropriate directory (`docs/source/changelog/`). Make any necessary adjustments manually via the generated rst file or by editing the GitHub PR that needs editing and rerunning the script.
 
-With the new commit in place, stage your changes and make a PR. Verify the changelog appears as expected in RTD/sphinx before making the release!
+With the new commit in place, stage your changes and make a PR. Verify the changelog appears as expected in RTD/sphinx before creating the release!
 
+## Creating a release on GitHub
 
 **NEVER PUSH MANUALLY TO PYPI**: There are automatic actions which does that job for you as well as other. So creating a Release in Github After checking everything else would simply work out of the box.
 
-## Creating a release on GitHub
 The process for creating a new release is documented [here](https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/managing-releases-in-a-repository#creating-a-release). For regular releases, increment the minor (second decimal) and reset the patch (third decimal) (e.g. X.1.Z->vX.2.0) and for bugfixes, only increment the third (e.g. vX.Y.4->vX.Y.5). The release title is the same as the tag name. You don't need to create a tag from the command line as one will automatically be created for the release.
 
 ### Publish to PyPI (requires maintainer permissions on PyPI)
