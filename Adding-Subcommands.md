@@ -1,3 +1,5 @@
+# This is outdated
+
 # General Overview
 
 When adding a subcommand to Manim, the following files may be modified: 
