@@ -2,7 +2,7 @@
 - [ ] Create the changelog, bump the version number, and submit a PR for the release
 - [ ] Verify the docs build properly and the changelog appears properly formatted (2 approvals required)
 - [ ] Check if there are open PRs that should be merged for the next release (squash & merge and rerun the changelog script)
-
+- [ ] Remove all objects/methods that are deprecated with a decorator (e.g. `@deprecated(until="v0.6.0" ...` )
 ## Create the Changelog
 
 To generate a changelog for the next release, use [scripts/dev_changelog.py](https://github.com/ManimCommunity/manim/blob/master/scripts/dev_changelog.py) under the root of the repository. You will need to generate a GitHub Personal Access Token (PAT) to use GitHub's API in the python script. You can do so (when logged in) here https://github.com/settings/tokens.
