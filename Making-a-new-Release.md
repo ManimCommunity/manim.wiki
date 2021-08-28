@@ -46,7 +46,7 @@ Docker images for new releases are built automatically, no manual intervention r
 
 ## Announcements
 
-Prepare release announcement text.
-Post release announcement on reddit
-Post release announcement on Twitter
-Post release announcement on #announcements channel in discord
+- [ ] Prepare release announcement text.
+- [ ] Post release announcement on reddit
+- [ ] Post release announcement on Twitter
+- [ ] Post release announcement on #announcements channel in discord
