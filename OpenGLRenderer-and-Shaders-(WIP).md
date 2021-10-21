@@ -33,6 +33,24 @@ class MyCustomClass(OpenGLVMobject):
 
 ### Passing Data to Shaders
 
+We need to pass data to the shaders to be processed and rendered on the graphics card. There are different types of data that can be used by shaders, the first type we will discuss is data that can vary for each vertex, in opengl these are known as **attributes**. If we take a simple triangle as an example, it can be defined by 3 vertices. We need a way to pass data such as color and position of each vertex. We do this using a flexible [descriptor](https://docs.python.org/3.8/howto/descriptor.html) `_Data` that can be found [here](https://github.com/ManimCommunity/manim/blob/main/manim/utils/config_ops.py). This allows us to use keys such as 'points' to hold our position data and map them to the shader input 'point' attribute for a each vertex. Let's look at an example of how this is set up.
+
+Taking `OpenGLMobject` as an example we initialise `points` as at the class level as below:
+
+```py
+class OpenGLMobject:
+    ...
+    points = _Data()
+```
+
+This will create the key in our descriptor and we can now treat it like an instance attribute, and in this case this assign positions to each vertex as below.
+
+```py
+self.points = points # numpy array containing xyz points with shape (n, 3)
+```
+
+Now that we have our attribute created and all our points are ready, however this array isn't passed directly to the vertex shader. The vertex shader may use different keys, for example it may have an input such as `in vec3 point;`. The reason for this is that the vertex shader will only take in a single vertex (point) at a time, so if we have three vertices for our triangle the vertex shader will only have access to one at a time. `OpenGLMObject` contains a method `read_data_to_shader` that will map from manim's data keys to the shaders keys, in other words map the `points` key to she shaders 'point' key. 
+
 ### Using Custom Shaders
 
 ### Vertex Shaders
