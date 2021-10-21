@@ -49,7 +49,7 @@ This will create the key in our descriptor and we can now treat it like an insta
 self.points = points # numpy array containing xyz points with shape (n, 3)
 ```
 
-Now that we have our attribute created and all our points are ready, however this array isn't passed directly to the vertex shader. The vertex shader may use different keys, for example it may have an input such as `in vec3 point;`. The reason for this is that the vertex shader will only take in a single vertex (point) at a time, so if we have three vertices for our triangle the vertex shader will only have access to one at a time. `OpenGLMObject` contains a method `read_data_to_shader` that will map from manim's data keys to the shaders keys, in other words map the `points` key to she shaders 'point' key. 
+Now that we have our attribute created and all our points are ready, however this array isn't passed directly to the vertex shader. The vertex shader may use different keys, for example it may have an input such as `in vec3 point;`. The reason for this is that the vertex shader will only take in a single vertex (point) at a time, so if we have three vertices for our triangle the vertex shader will only have access to one at a time. `OpenGLMObject` contains a method `read_data_to_shader` that will map from manim's data keys to the shaders keys, in other words map the 'points' key to she shaders 'point' key. 
 
 ### Using Custom Shaders
 
