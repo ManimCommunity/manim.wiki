@@ -106,3 +106,5 @@ Manim's shader class would be assigning this by `self.shader_program['gloss'] = 
 ## Fragment Shaders
 
 # Testing logic
+
+# Graphing in Manim
