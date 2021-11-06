@@ -113,15 +113,15 @@ When working with graphs in Manim, you will mainly be relying on these files: `c
 
 ## Description of graphing classes.
 
-### [`CoordinateSystem`](https://docs.manim.community/en/latest/reference/manim.mobject.coordinate_systems.CoordinateSystem.html)
+### [CoordinateSystem](https://docs.manim.community/en/latest/reference/manim.mobject.coordinate_systems.CoordinateSystem.html)
 
 `CoordinateSystem` is the parent class of `Axes`. It initalizes the following information: `x_range`/`y_range`/`x_length`/`y_length`. It's an abstract class and stores attributes/methods that are meant to be shared among all graphing-related classes. Although, all current classes inherit from `Axes` instead, so there isn't a clear need for this class. Mostly exists for organization purposes
 
-### [`Axes`](https://docs.manim.community/en/latest/reference/manim.mobject.coordinate_systems.Axes.html)
+### [Axes](https://docs.manim.community/en/latest/reference/manim.mobject.coordinate_systems.Axes.html)
 
 `Axes` is the primary graphing class in Manim. Its job is to create the axes via `_create_axis` (which then goes on to `NumberLine` and position them appropiately. It's the class from which the methods defined in `CoordinateSystem` are used. `Axes` offers many useful methods, such as specifying points along the graph (`coords_to_point`) and plotting functions (`plot`). Its important to remember that the axes of an `Axes` mobject are `NumberLine`s. So you can use any methods defined in `NumberLine` when dealing with them via `Axes.x_axis.<method>`, for example.
 
-### [`NumberLine`](https://docs.manim.community/en/latest/reference/manim.mobject.number_line.NumberLine.html)
+### [NumberLine](https://docs.manim.community/en/latest/reference/manim.mobject.number_line.NumberLine.html)
 
 `NumberLine` is the true backbone of Manim's graphing system. It handles everything from creating the ticks, labels, lines and configuration for a graph. It support different scales (logarithmic, linear) and must account for these. Almost everything it generates can be accessed after creation and modified. Inherits from `Line` to create the actual NumberLine.
 
@@ -139,7 +139,7 @@ Make the line (length determined by `x_range`/`length`), `get_tick_range` determ
 
 Scaling/`add_labels` can generate custom label mobjects, but the general idea remains the same.
 
-### `_ScaleBase`
+### _ScaleBase
 
 `_ScaleBase` is an abstract base class which introduces different options for how `NumberLine`/`ParametricFunction` are created. For example, `LogBase` allows a user to define a custom base and offers the `get_custom_labels` method for generating labels for a `NumberLine` in the form of base^exponent.
 
@@ -149,7 +149,7 @@ The `function` for `LogBase` is simply an exponential in the form of `base^{valu
 
 **NOTE**: `function`/`inverse_function` may not be valid everywhere in the domain: log(0) is undefined.
 
-### [`NumberPlane`](https://docs.manim.community/en/latest/reference/manim.mobject.coordinate_systems.NumberPlane.html?highlight=NumberPlane)
+### [NumberPlane](https://docs.manim.community/en/latest/reference/manim.mobject.coordinate_systems.NumberPlane.html?highlight=NumberPlane)
 
 `NumberPlane` is effectively equivalent to `Axes` in terms of generating the axes apart from some minor configuration changes. However, the background lines introduce more complexity.
 
@@ -159,19 +159,19 @@ Here's the breakdown for the background lines: `_init_background_lines` --> `_ge
 - `_get_lines`: An intermediary method which passes in parameters into `_get_lines_parallel_to_axis`. It calls the method twice, once to generate the horizontal lines, and once for the vertical lines. It puts these lines into two separate `VGroups` and returns them to `_init_background_lines`.
 - `_get_lines_parallel_to_axis`: Actually generates the lines. It iterates over the `x_step` of the perpendicular axis. `y_range[2]` for the horizontal lines and `x_range[2]` for the vertical lines. There are some precautions taken when `0` is not included in the range and the scaling function of the axis. 🚧More description needed🚧
 
-### `ThreeDAxes`
+### ThreeDAxes
 
 `ThreeDAxes` is really just an `Axes` that creates a third `NumberLine` mobject and rotates it to position it along the z-axis. Its only unique method is `get_z_axis_label`. 
 
-### `PolarPlane`
+### PolarPlane
 
 🚧Under construction🚧
 
-### `ComplexPlane`
+### ComplexPlane
 
 A `NumberPlane` which has support for complex numbers.
 
-### `ParametricFunction`
+### ParametricFunction
 
 🚧Under construction🚧
 
