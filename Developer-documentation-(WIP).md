@@ -151,7 +151,7 @@ The `function` for `LogBase` is simply an exponential in the form of `base^{valu
 
 ### [NumberPlane](https://docs.manim.community/en/latest/reference/manim.mobject.coordinate_systems.NumberPlane.html?highlight=NumberPlane)
 
-`NumberPlane` is effectively equivalent to `Axes` in terms of generating the axes apart from some minor configuration changes. However, the background lines introduce more complexity.
+`NumberPlane` is effectively equivalent to `Axes` in terms of generating the axes, apart from some minor stylistic changes. However, the background lines introduce more complexity to the class.
 
 Here's the breakdown for the background lines: `_init_background_lines` --> `_get_lines` --> `_get_lines_parallel_to_axis`.
 
