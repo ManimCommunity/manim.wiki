@@ -61,6 +61,9 @@ class Renderer:
     # Methods
 ```
 
+## Timeline
+Jan 21 - ?
+
 ## Ideas / Discussion
 
 - Can we create an abstraction for mobjects that can be understood by any renderer?
