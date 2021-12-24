@@ -78,6 +78,20 @@ Jan 21 - ?
 
 - In opengl a lot of objects are created each frame. E.g. Mesh and ShaderWrapper objects are created for each mobject each frame. We should avoid this to improve performance
 
+### Rendering specifics
+
+#### VMobject data
+
+- VMobjects: should they consist of quadratic or cubic bezier curves?
+
+- Quadratic bezier curve advantages: Simpler to render, closed-form solution for signed distance field
+
+- Quadratic bezier curve disadvantages: Less smooth ($C^1$ continuity for smoothed composite quadratic beziers) than cubic, SVGs may contain cubic beziers which will have to be approximated to quadratic beziers if we want to render them
+
+- Rendering approaches: render quadratic bezier signed distance field directly, or approximate with polylines?
+
+- Is the fill of a VMobject well defined in 3D where not all the points are coplanar? What do we do then? What does Grant's shaders already do?
+
 ## Tasks
 
 - [] Create an abstract renderer (in progress)
