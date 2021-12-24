@@ -60,3 +60,27 @@ class Renderer:
     # Attributes
     # Methods
 ```
+
+## Ideas / Discussion
+
+- Can we create an abstraction for mobjects that can be understood by any renderer?
+
+- Where possible use the same logic / objects for all renderers and where not possible move that logic to the renderers
+
+- Define clear responsibilities for mobjects and renderers. E.g. what is the minimum mobjects should do and leave the rest to the renderers?
+
+- Refactoring the config included in manim 1.0?
+
+- Try to reduce the number of flags as it increases complexity. Some discussion on it here - https://github.com/ManimCommunity/manim/issues/2069
+
+- In opengl a lot of objects are created each frame. E.g. Mesh and ShaderWrapper objects are created for each mobject each frame. We should avoid this to improve performance
+
+## Tasks
+
+- [] Create an abstract renderer (in progress)
+
+- [] Make scene agnostic to the renderer (in progress)
+
+- [] Create a mobject class that can be used by both renderers
+
+- [] Remove opengl_compatibility (likely will depend on a number of other tasks)
