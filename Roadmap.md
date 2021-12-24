@@ -64,6 +64,10 @@ class Renderer:
 ## Timeline
 Jan 21 - ?
 
+## Contribution guidelines
+- Main branch to be frozen, only bugfix support (or no support at all?)
+- Most PRs to the refactor branch unrelated to the refactor may be ignored
+
 ## Ideas / Discussion
 
 - Can we create an abstraction for mobjects that can be understood by any renderer?
