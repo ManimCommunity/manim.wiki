@@ -98,13 +98,13 @@ Jan 21 - ?
 
 ## Tasks
 
-- [] Create an abstract renderer (in progress)
+- [ ] Create an abstract renderer (in progress)
 
-- [] Make scene agnostic to the renderer (in progress)
+- [ ] Make scene agnostic to the renderer (in progress)
 
-- [] Create a mobject class that can be used by both renderers
+- [ ] Create a mobject class that can be used by both renderers
 
-- [] Remove opengl_compatibility (likely will depend on a number of other tasks)
+- [ ] Remove opengl_compatibility (likely will depend on a number of other tasks)
 
 ## Tools
 
