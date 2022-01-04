@@ -105,3 +105,29 @@ Jan 21 - ?
 - [] Create a mobject class that can be used by both renderers
 
 - [] Remove opengl_compatibility (likely will depend on a number of other tasks)
+
+## Tools
+
+### Visualization
+
+From [Discord](https://discord.com/channels/581738731934056449/835194743256121414/923796143052312576):
+
+> Hello! Anticipating the discussion for the roadmap, I was hoping there would be an easy way to get a big-picture view of the codebase so I used `py2puml` and `plantuml` to make a class diagram for everything in `manim/mobject`.
+> 
+> `py2puml` is pretty strict so I've had to clean up or omit parts of the `manim` codebase (only in five files), but I'm hoping to clean up that branch soon so I can share the process. Eventually all of `manim` could be done I suppose, but I can get to that later.
+>
+> I plan to make a copy of the `manim_mobject.txt` and edit that by hand for some drafting and design wishlist stuff that's easy to visualise and share (can't tell yet if that's going to be easier than just using the above workflow on a draft branch).
+>
+> Attached should be `manim_mobject.txt` which is in PlantUML syntax and can just be run with `plantuml -tsvg manim_mobject.txt` to output an svg (the default png output cuts off for me but ymmv). I'll also try to send the svg but it's quite wide!
+
+As of 2022-01-03, `manim/mobject` on branch `main` is good to go. Still working on getting `py2puml` to work on the whole codebase :)
+
+#### tl;dr
+
+In `manim`'s git root directory on your terminal:
+```sh
+$ py2puml manim/mobject manim.mobject > manim_mobject.puml
+$ plantuml -tsvg manim_mobject.puml
+```
+
+![PlantUML class diagram for manim/mobject](https://raw.githubusercontent.com/gist/citrusmunch/74d871dfbbbd38acba7adda4e99b37db/raw/3dc2b6610f658b25e0a50cfa97202af175e15d4e/manim_mobject.svg)
