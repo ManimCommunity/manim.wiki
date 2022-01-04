@@ -124,6 +124,8 @@ As of 2022-01-03, `manim/mobject` on branch `main` is good to go. Still working 
 
 #### tl;dr
 
+Use [py2puml](https://pypi.org/project/py2puml/) and [PlantUML](https://plantuml.com/) to make a class diagram for `manim`.
+
 In `manim`'s git root directory on your terminal:
 ```sh
 $ py2puml manim/mobject manim.mobject > manim_mobject.puml
