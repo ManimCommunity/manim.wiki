@@ -62,7 +62,7 @@ class Renderer:
 ```
 
 ## Timeline
-Jan 21 - ?
+Jan 2022 - ?
 
 ## Contribution guidelines
 - Main branch to be frozen, only bugfix support (or no support at all?)
