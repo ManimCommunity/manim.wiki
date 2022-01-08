@@ -145,19 +145,19 @@ Jan 2022 - ?
 - real-time interactive scenes?
 - should we be using a model like reactive programming/MVC/etc?
 
-### Notes
+#### Notes
 [slides](https://benjamin-hackl.at/downloads/talks/2022-01-08-manimtownhall/#/0/1)
 
 the point of Open Collective is to be completely transparent with funds
 
 Gitlab is maybe cheaper for CI? rate limiting related?
 
-#### Goals for Manim
+##### Goals for Manim
 
 TeX for mathematical videos
 easy to use, hard to master
 
-##### community input:
+###### community input:
 - sane defaults
 - code based 2d animation library in python
 - highly customizable
@@ -173,7 +173,7 @@ easy to use, hard to master
 - GUI could be helpful and handy especially you want to preview text locations and such
 - https://github.com/ManimCommunity/manim/pull/1901
 
-##### Relationship to 3b1b version
+###### Relationship to 3b1b version
 - unrealistic to match 3b1b
 - community edition able to stand on its own
 - not so much danger in making breaking changes
@@ -181,7 +181,7 @@ easy to use, hard to master
 - recommend 3b1b for interactivity and opengl
 - default is to recommend ce due to usage and docs
 
-##### interface wishlist
+###### interface wishlist
 - svg parser lib
 - svg export
 - data vis (pandas)
@@ -195,14 +195,14 @@ easy to use, hard to master
 - lottie
 - javascript
 
-#### refactor
+##### refactor
 - bugfixes still merge in main?
 - mostly feature freeze
 - ditch cairo?
 - shaders?
 - multiple renderer solution is good for long-term
 
-#### maki
+##### maki
 - experimental rendering backend for c++
 - uses opengl rn, but rendering apis can be easily implemented
   renderer vs renderer api
@@ -212,7 +212,7 @@ easy to use, hard to master
 - atom chains; diffs of frames (applying and reversing objects in scenes)
 - pretty neato!
 
-#### else
+##### else
 - work allocation?
 - more proposals and drafting needed
 
