@@ -96,6 +96,8 @@ Jan 21 - ?
 
 - Is the fill of a VMobject well defined in 3D where not all the points are coplanar? What do we do then? What does Grant's shaders already do?
 
+- Test rendering approaches: polyline vs signed distance field
+
 ## Tasks
 
 - [ ] Create an abstract renderer (in progress)
