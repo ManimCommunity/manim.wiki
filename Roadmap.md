@@ -98,6 +98,124 @@ Jan 2022 - ?
 
 - Test rendering approaches: polyline vs signed distance field
 
+### 2022-01-08 Meeting
+#### Agenda
+##### Steering Council and Project Governance
+- New Governance scheme in effect, Steering Council has been elected: See Manim [governance](https://www.manim.community/governance/)
+- Money
+  - OpenCollective account
+    - Expenses:
+      - Current maintenance costs: domain name
+      - Future expenses: server, backhub, paid github plan for more CI?
+      - Very far away goal: part-time/full-time paid devs
+  - If anyone has any funding opportunities, please let us know!
+
+##### Road to Manim 1.0
+- See also: [Roadmap - ManimCommunity/manim Wiki](https://github.com/ManimCommunity/manim/wiki/Roadmap)
+  - Maintenance mode: Aiming for cleaning up internals, in particular: creating clean, abstract interfaces for central concepts:
+    - Mobject, VMobject <- OpenGLMobject, OpenGLVMobject + trying to remove ConvertToOpenGL metaclass
+    - Making Scene renderer agnostic
+    - Abstract base class for Renderer, making CairoRenderer and OpenGLRenderer inherit from that new interface
+    - Clear the road for a new rendering backend (kill backwards compatibility now wherever necessary)
+    - What's in/out of scope to rewrite/refactor for "1.0"? Incremental code cleanup or complete redesign?
+  - While in Maintenance mode: PRs with new features will be held back.
+    - Will PRs from core devs be mergeable without review?
+    - Is Manim still expected to work, or are we allowed to break stuff temporarily?
+    - Are we still going to maintain the main branch? Will that be too much work?
+    - What happens to currently open PRs?
+  - Help is much appreciated!
+  - Maki
+
+##### Goals for Manim
+- What do we want `manim` to be?
+- How does Manim differ from other animation libraries
+  (reanimate, p5js, processing, lottie, etc.)? what is our niche?
+  why do users use Manim over other libraries? what functionality in Manim is not easily replicable in other
+  animation libraries?
+  - LaTeX rendering (except in Reanimate) is not easy in other libraries
+  - Nice default animations? eg. Create, Transform, Write
+- ignoring implementation details, how do we stay out of our own way in the future?
+- no need to future proof, but what are we trying to accomplish?
+- feature parity/superset of `manimgl`?
+- strictly a community attempt to reproduce the 3b1b style?
+- fully-featured programmatic svg editor? just for math/science?
+- an svg *animator*? interpolator extroidinaire? just render `shapely`/`sympy`/etc data? - something else?
+- something else?
+- entirely separate 2d/3d geometry library to just be rendered?
+- real-time interactive scenes?
+- should we be using a model like reactive programming/MVC/etc?
+
+### Notes
+[slides](https://benjamin-hackl.at/downloads/talks/2022-01-08-manimtownhall/#/0/1)
+
+the point of Open Collective is to be completely transparent with funds
+
+Gitlab is maybe cheaper for CI? rate limiting related?
+
+#### Goals for Manim
+
+TeX for mathematical videos
+easy to use, hard to master
+
+##### community input:
+- sane defaults
+- code based 2d animation library in python
+- highly customizable
+- Programmatic animations. I tried to do these things in After Effects and it's such a pain.
+- programmatic and mostly deterministic output
+- Is there a possibility of Manim going the Blender way, wherein there's a realtime GUI alongwith coding tab..
+  so that someone could either use GUI to animate OR directly code as is being done now.
+  - above is hard
+  - possible with dearpygui?
+  - https://www.aquabeam.me/manim/opengl_guide/
+- I wish Manim was more animation focused. "always redraw" and updaters should be somehow the default behavior
+- what are your feelings about the separation of manim the library and the source for a manim video? Should we make that break cleaner? eg having our own .manim source file that compiles to a video? Instead of having every user subclass Scene and implementing their own construct method?
+- GUI could be helpful and handy especially you want to preview text locations and such
+- https://github.com/ManimCommunity/manim/pull/1901
+
+##### Relationship to 3b1b version
+- unrealistic to match 3b1b
+- community edition able to stand on its own
+- not so much danger in making breaking changes
+  not preventative for trying to bring in 3b1b features
+- recommend 3b1b for interactivity and opengl
+- default is to recommend ce due to usage and docs
+
+##### interface wishlist
+- svg parser lib
+- svg export
+- data vis (pandas)
+- more reliant on optimized external libs
+- napari https://github.com/napari/napari
+- quaternions
+- code vis
+- sage
+- geogebra/desmos replacement
+- sympy
+- lottie
+- javascript
+
+#### refactor
+- bugfixes still merge in main?
+- mostly feature freeze
+- ditch cairo?
+- shaders?
+- multiple renderer solution is good for long-term
+
+#### maki
+- experimental rendering backend for c++
+- uses opengl rn, but rendering apis can be easily implemented
+  renderer vs renderer api
+- time travel!
+- only need to add one folder to `renderer` for new backends
+- platform `glfw`; might want another for web
+- atom chains; diffs of frames (applying and reversing objects in scenes)
+- pretty neato!
+
+#### else
+- work allocation?
+- more proposals and drafting needed
+
 ## Tasks
 
 - [ ] Create an abstract renderer (in progress)
