@@ -1,6 +1,6 @@
 # Updaters
 - Updaters are just functions that are added to the scene, and not necessarily tied to any mobject
-- Base updaters are argumentless- Special updaters: dt updaters, total_time updaters 
+- Base updaters are nullary (argumentless) - Special updaters: dt updaters, total_time updaters 
 - these partially applicate to base updaters- Alpha updater: just a total time updater with some extra processing with rate func
 - Mobject updaters: Mobject versions of the above, partially applicate to non-mobject versions
 - Updaters with a known runtime (how to specify the runtime? what if the updater actually takes longer or shorter than what it says it'll run for?) gets shown in the CLI with a progress bar. Updaters with an unknown runtime also gets shown in the CLI but doesn't have a progress bar
