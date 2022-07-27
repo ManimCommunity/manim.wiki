@@ -8,7 +8,7 @@ Questions that have been added to the documentation should be removed from the e
 
 ### How to get video file output when I use the OpenGL renderer?
 
-You need to use `--write_to_movie` option. Note: at the moment, this option only works when passing it from the command line, setting it in a config file does not work. For more details see [this issue](https://github.com/ManimCommunity/manim/issues/2762).
+You need to use the `--write_to_movie` option. Note: at the moment, this option only works when passing it from the command line, setting it in a config file does not work. For more details see [this issue](https://github.com/ManimCommunity/manim/issues/2762).
 
 ---
 
