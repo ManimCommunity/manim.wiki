@@ -6,6 +6,27 @@ Questions that have been added to the documentation should be removed from the e
 
 ---
 
-Q: How to get video output when I use opengl?
+### How to get video file output when I use the OpenGL renderer?
 
-A: You need to use `--write_to_movie` option. In version 0.15.2, this option only works in command line, setting in `manim.cfg` cannot work (For more detail reason, see [this issue](https://github.com/ManimCommunity/manim/issues/2762) )
+You need to use `--write_to_movie` option. Note: at the moment, this option only works when passing it from the command line, setting it in a config file does not work. For more details see [this issue](https://github.com/ManimCommunity/manim/issues/2762).
+
+---
+
+### How can I use a debugger (e.g., in VS Code or PyCharm) with my Manim scenes?
+
+The easiest way of doing so is rendering your scene from within your Python file, that means:
+instead of running `manim -qm -p my_file.py MyScene` from the command line, call the ``Scene.render``
+function directly from your file like this:
+
+```py
+from manim import *
+
+class MyScene(Scene):
+    ...
+
+with tempconfig({'quality': 'medium_quality', 'preview': True}):
+    scene_object = MyScene()
+    scene_object.render()
+```
+
+Then you can simply run the default Python debugger of your IDE on your file.
