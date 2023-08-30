@@ -32,8 +32,8 @@ ManiMeets are community meetings with a focus on development of the library.
   > [docs/](https://github.com/ManimCommunity/manim/tree/main/docs), [tests/](https://github.com/ManimCommunity/manim/tree/main/tests),
   > and [scripts/](https://github.com/ManimCommunity/manim/tree/main/scripts)) and finally an
   > in-depth look at the core package starting at the entrypoint ([manim/*](https://github.com/ManimCommunity/manim/tree/main/manim)).
-
-The in-depth look will take a look at all of the core modules (_config, animation, camera, cli, etc.) but will focus at length on the relations between the renderer, scene, and mobject modules.
+  >
+  > The in-depth look will take a look at all of the core modules (_config, animation, camera, cli, etc.) but will focus at length on the relations between the renderer, scene, and mobject modules.
 - *MrDiver* -- TBA/OpenGL
   > TBA
 - *dudewaldo4* -- Pursuing Integrated Algebra
