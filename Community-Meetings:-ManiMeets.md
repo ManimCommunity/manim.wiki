@@ -14,11 +14,11 @@ ManiMeets are community meetings with a focus on development of the library.
 | --- | --- | --- |
 | 16:00 -- 16:45 | Benjamin Hackl | Contributing and You: A step-by-step introduction to developing Manim |  
 | 16:45 -- 17:00 | | *Break and Socializing* |
-| 17:00 -- 17:30 | jsonV | Introduction to Manim's Project Structure |
-| 17:30 -- 18:00 | MrDiver | TBA/OpenGL |
-| 18:00 -- 18:20 | | *Break and Socializing* |
-| 18:20 -- 18:40 | dudewaldo4 | Pursuing Integrated Algebra |
-| 18:40 -- open end | everyone | Q&A on development and community |
+| 17:00 -- 17:40 | jsonV | Introduction to Manim's Project Structure |
+| 17:40 -- 18:20 | MrDiver | TBA/OpenGL |
+| 18:00 -- 18:40 | | *Break and Socializing* |
+| 18:40 -- 19:00 | dudewaldo4 | Pursuing Integrated Algebra |
+| 19:00 -- open end | everyone | Q&A on development and community |
 
 ### Abstracts
 
