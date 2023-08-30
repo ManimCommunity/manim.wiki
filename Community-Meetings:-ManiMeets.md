@@ -16,7 +16,7 @@ ManiMeets are community meetings with a focus on development of the library.
 | 16:45 -- 17:00 | | *Break and Socializing* |
 | 17:00 -- 17:40 | jsonV | Introduction to Manim's Project Structure |
 | 17:40 -- 18:20 | MrDiver | TBA/OpenGL |
-| 18:00 -- 18:40 | | *Break and Socializing* |
+| 18:20 -- 18:40 | | *Break and Socializing* |
 | 18:40 -- 19:00 | dudewaldo4 | Pursuing Integrated Algebra |
 | 19:00 -- open end | everyone | Q&A on development and community |
 
