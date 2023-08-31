@@ -34,7 +34,7 @@ ManiMeets are community meetings with a focus on development of the library.
   > in-depth look at the core package starting at the entrypoint ([manim/*](https://github.com/ManimCommunity/manim/tree/main/manim)).
   >
   > The in-depth look will take a look at all of the core modules (_config, animation, camera, cli, etc.) but will focus at length on the relations between the renderer, scene, and mobject modules.
-- *MrDiver* -- TBA/OpenGL
-  > TBA
+- *MrDiver* -- The verts and frags of OpenGL
+  > A quick tour on OpenGL, Manim and debugging shaders.
 - *dudewaldo4* -- Pursuing Integrated Algebra
   > A showcase of some early work in incorporating an understanding of algebraic structure into tex mobjects, allowing for intelligent and structure-aware transformations between latex expressions with minimal instruction from the end user.
