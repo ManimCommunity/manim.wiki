@@ -17,8 +17,8 @@ ManiMeets are community meetings with a focus on development of the library.
 | 17:00 -- 17:40 | jsonV | Introduction to Manim's Project Structure |
 | 17:40 -- 18:20 | MrDiver | The verts and frags of OpenGL |
 | 18:20 -- 18:40 | | *Break and Socializing* |
-| 18:40 -- 19:00 | dudewaldo4 | Pursuing Integrated Algebra |
-| 19:00 -- open end | everyone | Q&A on development and community |
+| ~~18:40 -- 19:00~~ | ~~dudewaldo4~~ | ~~Pursuing Integrated Algebra~~ |
+| 18:40 -- open end | everyone | Q&A on development and community |
 
 ### Abstracts
 
@@ -36,5 +36,5 @@ ManiMeets are community meetings with a focus on development of the library.
   > The in-depth look will take a look at all of the core modules (_config, animation, camera, cli, etc.) but will focus at length on the relations between the renderer, scene, and mobject modules.
 - *MrDiver* -- The verts and frags of OpenGL
   > A quick tour on OpenGL, Manim and debugging shaders.
-- *dudewaldo4* -- Pursuing Integrated Algebra
+- ~~*dudewaldo4* -- Pursuing Integrated Algebra~~ (will take place at a future date)
   > A showcase of some early work in incorporating an understanding of algebraic structure into tex mobjects, allowing for intelligent and structure-aware transformations between latex expressions with minimal instruction from the end user.
