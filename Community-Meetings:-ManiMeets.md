@@ -8,17 +8,19 @@ ManiMeets are community meetings with a focus on development of the library.
 - Date: September 1, 2023 / 16:00 (UTC+2)
 - Location: [Discord](https://manim.community/discord) and [Twitch](https://twitch.tv/behackl)
 
-*Preliminary* Schedule:
+Schedule:
 
-| Time (in UTC+2 / CEST) | Speaker | Title |
-| --- | --- | --- |
-| 16:00 -- 16:45 | Benjamin Hackl | Contributing and You: A step-by-step introduction to developing Manim |  
-| 16:45 -- 17:00 | | *Break and Socializing* |
-| 17:00 -- 17:40 | jsonV | Introduction to Manim's Project Structure |
-| 17:40 -- 18:20 | MrDiver | The verts and frags of OpenGL |
-| 18:20 -- 18:40 | | *Break and Socializing* |
-| ~~18:40 -- 19:00~~ | ~~dudewaldo4~~ | ~~Pursuing Integrated Algebra~~ |
-| 18:40 -- open end | everyone | Q&A on development and community |
+| Time (in UTC+2 / CEST) | Speaker | Title | Recording |
+| --- | --- | --- | --- |
+| 16:00 -- 16:45 | Benjamin Hackl | Contributing and You: A step-by-step introduction to developing Manim | [YouTube](https://youtu.be/JbUjqf4GVdM) |
+| 16:45 -- 17:00 | | *Break and Socializing* | |
+| 17:00 -- 17:40 | jsonV | Introduction to Manim's Project Structure | [YouTube](https://youtu.be/PA67VKpPQ9g) |
+| 17:40 -- 18:20 | MrDiver | The verts and frags of OpenGL | [YouTube](https://youtu.be/mvpPSZ_jmec) |
+| 18:20 -- 18:40 | | *Break and Socializing* | |
+| ~~18:40 -- 19:00~~ | ~~dudewaldo4~~ | ~~Pursuing Integrated Algebra~~ | |
+| 18:40 -- open end | everyone | Q&A on development and community | |
+
+Full recording from Stream: https://www.twitch.tv/videos/1914996632
 
 ### Abstracts
 
